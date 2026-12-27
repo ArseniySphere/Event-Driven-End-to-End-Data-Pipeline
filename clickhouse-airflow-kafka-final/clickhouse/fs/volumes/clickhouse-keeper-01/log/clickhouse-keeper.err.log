@@ -1,0 +1,1327 @@
+2026.12.24 15:03:34.662987 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.24 15:03:34.684360 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::KeeperStateManager(int, String const&, String const&, Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::KeeperContext>) @ 0x0000000015ae8d53
+7. DB::KeeperServer::KeeperServer(std::shared_ptr<DB::KeeperConfigurationAndSettings> const&, Poco::Util::AbstractConfiguration const&, ConcurrentBoundedQueue<DB::KeeperResponseForSession>&, ConcurrentBoundedQueue<DB::CreateSnapshotTask>&, std::shared_ptr<DB::KeeperContext>, DB::KeeperSnapshotManagerS3&, std::function<void (unsigned long, DB::KeeperRequestForSession const&)>) @ 0x0000000015a448fd
+8. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a11d82
+9. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+10. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+11. Poco::Util::Application::run() @ 0x00000000188a7ff1
+12. DB::Keeper::run() @ 0x000000000a3488ba
+13. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+14. main @ 0x000000000a345f1d
+15. __pow_finite @ 0x0000000000029d90
+16. __remainder_finite @ 0x0000000000029e40
+17. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.24 15:03:34.686432 [ 1 ] {} <Warning> KeeperLogStore: No logs exists in /var/lib/clickhouse/coordination/log. It's Ok if it's the first run of clickhouse-keeper.
+2026.12.24 15:03:34.690311 [ 1 ] {} <Warning> KeeperLogStore: Removing all changelogs
+2026.12.24 15:03:34.698646 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.24 15:03:34.698913 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperServer::startup(Poco::Util::AbstractConfiguration const&, bool) @ 0x0000000015a4d917
+7. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a12202
+8. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+9. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+10. Poco::Util::Application::run() @ 0x00000000188a7ff1
+11. DB::Keeper::run() @ 0x000000000a3488ba
+12. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+13. main @ 0x000000000a345f1d
+14. __pow_finite @ 0x0000000000029d90
+15. __remainder_finite @ 0x0000000000029e40
+16. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.24 15:03:36.607129 [ 50 ] {} <Warning> RaftInstance: Election timeout, initiate leader election
+2026.12.24 15:03:36.639501 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.24 15:03:36.646499 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&, DB::CoordinationSettings const&) const @ 0x0000000015aed8cb
+7. DB::KeeperServer::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&) @ 0x0000000015a541bc
+8. DB::KeeperDispatcher::updateConfiguration(Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a1ea41
+9. DB::Context::updateKeeperConfiguration(Poco::Util::AbstractConfiguration const&) const @ 0x0000000013cfd5cc
+10. void std::__function::__policy_func<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>::__call_func[abi:fe210105]<DB::Keeper::main(std::vector<String, std::allocator<String>> const&)::$_8>(std::__function::__policy_storage const*, Poco::AutoPtr<Poco::Util::AbstractConfiguration>&&, bool) @ 0x000000000a3598d9
+11. DB::ConfigReloader::reloadIfNewer(bool, bool, bool, bool) @ 0x00000000120865db
+12. DB::ConfigReloader::ConfigReloader(std::basic_string_view<char, std::char_traits<char>>, std::vector<String, std::allocator<String>> const&, String const&, std::unique_ptr<zkutil::ZooKeeperNodeCache, std::default_delete<zkutil::ZooKeeperNodeCache>>&&, std::shared_ptr<Poco::Event> const&, std::function<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>&&) @ 0x0000000012084c6d
+13. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34ce28
+14. Poco::Util::Application::run() @ 0x00000000188a7ff1
+15. DB::Keeper::run() @ 0x000000000a3488ba
+16. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+17. main @ 0x000000000a345f1d
+18. __pow_finite @ 0x0000000000029d90
+19. __remainder_finite @ 0x0000000000029e40
+20. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.24 15:05:11.381073 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.24 15:05:11.381366 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::KeeperStateManager(int, String const&, String const&, Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::KeeperContext>) @ 0x0000000015ae8d53
+7. DB::KeeperServer::KeeperServer(std::shared_ptr<DB::KeeperConfigurationAndSettings> const&, Poco::Util::AbstractConfiguration const&, ConcurrentBoundedQueue<DB::KeeperResponseForSession>&, ConcurrentBoundedQueue<DB::CreateSnapshotTask>&, std::shared_ptr<DB::KeeperContext>, DB::KeeperSnapshotManagerS3&, std::function<void (unsigned long, DB::KeeperRequestForSession const&)>) @ 0x0000000015a448fd
+8. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a11d82
+9. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+10. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+11. Poco::Util::Application::run() @ 0x00000000188a7ff1
+12. DB::Keeper::run() @ 0x000000000a3488ba
+13. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+14. main @ 0x000000000a345f1d
+15. __pow_finite @ 0x0000000000029d90
+16. __remainder_finite @ 0x0000000000029e40
+17. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.24 15:05:11.387570 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.24 15:05:11.387870 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperServer::startup(Poco::Util::AbstractConfiguration const&, bool) @ 0x0000000015a4d917
+7. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a12202
+8. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+9. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+10. Poco::Util::Application::run() @ 0x00000000188a7ff1
+11. DB::Keeper::run() @ 0x000000000a3488ba
+12. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+13. main @ 0x000000000a345f1d
+14. __pow_finite @ 0x0000000000029d90
+15. __remainder_finite @ 0x0000000000029e40
+16. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.24 15:05:12.613771 [ 58 ] {} <Warning> RaftInstance: Election timeout, initiate leader election
+2026.12.24 15:05:12.656107 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.24 15:05:12.656803 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&, DB::CoordinationSettings const&) const @ 0x0000000015aed8cb
+7. DB::KeeperServer::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&) @ 0x0000000015a541bc
+8. DB::KeeperDispatcher::updateConfiguration(Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a1ea41
+9. DB::Context::updateKeeperConfiguration(Poco::Util::AbstractConfiguration const&) const @ 0x0000000013cfd5cc
+10. void std::__function::__policy_func<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>::__call_func[abi:fe210105]<DB::Keeper::main(std::vector<String, std::allocator<String>> const&)::$_8>(std::__function::__policy_storage const*, Poco::AutoPtr<Poco::Util::AbstractConfiguration>&&, bool) @ 0x000000000a3598d9
+11. DB::ConfigReloader::reloadIfNewer(bool, bool, bool, bool) @ 0x00000000120865db
+12. DB::ConfigReloader::ConfigReloader(std::basic_string_view<char, std::char_traits<char>>, std::vector<String, std::allocator<String>> const&, String const&, std::unique_ptr<zkutil::ZooKeeperNodeCache, std::default_delete<zkutil::ZooKeeperNodeCache>>&&, std::shared_ptr<Poco::Event> const&, std::function<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>&&) @ 0x0000000012084c6d
+13. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34ce28
+14. Poco::Util::Application::run() @ 0x00000000188a7ff1
+15. DB::Keeper::run() @ 0x000000000a3488ba
+16. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+17. main @ 0x000000000a345f1d
+18. __pow_finite @ 0x0000000000029d90
+19. __remainder_finite @ 0x0000000000029e40
+20. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.24 15:45:33.504293 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.24 15:45:33.504577 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::KeeperStateManager(int, String const&, String const&, Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::KeeperContext>) @ 0x0000000015ae8d53
+7. DB::KeeperServer::KeeperServer(std::shared_ptr<DB::KeeperConfigurationAndSettings> const&, Poco::Util::AbstractConfiguration const&, ConcurrentBoundedQueue<DB::KeeperResponseForSession>&, ConcurrentBoundedQueue<DB::CreateSnapshotTask>&, std::shared_ptr<DB::KeeperContext>, DB::KeeperSnapshotManagerS3&, std::function<void (unsigned long, DB::KeeperRequestForSession const&)>) @ 0x0000000015a448fd
+8. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a11d82
+9. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+10. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+11. Poco::Util::Application::run() @ 0x00000000188a7ff1
+12. DB::Keeper::run() @ 0x000000000a3488ba
+13. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+14. main @ 0x000000000a345f1d
+15. __pow_finite @ 0x0000000000029d90
+16. __remainder_finite @ 0x0000000000029e40
+17. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.24 15:45:33.517652 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.24 15:45:33.518715 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperServer::startup(Poco::Util::AbstractConfiguration const&, bool) @ 0x0000000015a4d917
+7. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a12202
+8. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+9. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+10. Poco::Util::Application::run() @ 0x00000000188a7ff1
+11. DB::Keeper::run() @ 0x000000000a3488ba
+12. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+13. main @ 0x000000000a345f1d
+14. __pow_finite @ 0x0000000000029d90
+15. __remainder_finite @ 0x0000000000029e40
+16. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.24 15:45:34.963484 [ 50 ] {} <Warning> RaftInstance: Election timeout, initiate leader election
+2026.12.24 15:45:34.991045 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.24 15:45:34.991582 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&, DB::CoordinationSettings const&) const @ 0x0000000015aed8cb
+7. DB::KeeperServer::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&) @ 0x0000000015a541bc
+8. DB::KeeperDispatcher::updateConfiguration(Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a1ea41
+9. DB::Context::updateKeeperConfiguration(Poco::Util::AbstractConfiguration const&) const @ 0x0000000013cfd5cc
+10. void std::__function::__policy_func<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>::__call_func[abi:fe210105]<DB::Keeper::main(std::vector<String, std::allocator<String>> const&)::$_8>(std::__function::__policy_storage const*, Poco::AutoPtr<Poco::Util::AbstractConfiguration>&&, bool) @ 0x000000000a3598d9
+11. DB::ConfigReloader::reloadIfNewer(bool, bool, bool, bool) @ 0x00000000120865db
+12. DB::ConfigReloader::ConfigReloader(std::basic_string_view<char, std::char_traits<char>>, std::vector<String, std::allocator<String>> const&, String const&, std::unique_ptr<zkutil::ZooKeeperNodeCache, std::default_delete<zkutil::ZooKeeperNodeCache>>&&, std::shared_ptr<Poco::Event> const&, std::function<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>&&) @ 0x0000000012084c6d
+13. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34ce28
+14. Poco::Util::Application::run() @ 0x00000000188a7ff1
+15. DB::Keeper::run() @ 0x000000000a3488ba
+16. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+17. main @ 0x000000000a345f1d
+18. __pow_finite @ 0x0000000000029d90
+19. __remainder_finite @ 0x0000000000029e40
+20. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.24 16:12:22.746269 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.24 16:12:22.770572 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::KeeperStateManager(int, String const&, String const&, Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::KeeperContext>) @ 0x0000000015ae8d53
+7. DB::KeeperServer::KeeperServer(std::shared_ptr<DB::KeeperConfigurationAndSettings> const&, Poco::Util::AbstractConfiguration const&, ConcurrentBoundedQueue<DB::KeeperResponseForSession>&, ConcurrentBoundedQueue<DB::CreateSnapshotTask>&, std::shared_ptr<DB::KeeperContext>, DB::KeeperSnapshotManagerS3&, std::function<void (unsigned long, DB::KeeperRequestForSession const&)>) @ 0x0000000015a448fd
+8. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a11d82
+9. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+10. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+11. Poco::Util::Application::run() @ 0x00000000188a7ff1
+12. DB::Keeper::run() @ 0x000000000a3488ba
+13. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+14. main @ 0x000000000a345f1d
+15. __pow_finite @ 0x0000000000029d90
+16. __remainder_finite @ 0x0000000000029e40
+17. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.24 16:12:22.791354 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.24 16:12:22.791655 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperServer::startup(Poco::Util::AbstractConfiguration const&, bool) @ 0x0000000015a4d917
+7. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a12202
+8. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+9. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+10. Poco::Util::Application::run() @ 0x00000000188a7ff1
+11. DB::Keeper::run() @ 0x000000000a3488ba
+12. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+13. main @ 0x000000000a345f1d
+14. __pow_finite @ 0x0000000000029d90
+15. __remainder_finite @ 0x0000000000029e40
+16. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.24 16:12:24.072972 [ 47 ] {} <Warning> RaftInstance: Election timeout, initiate leader election
+2026.12.24 16:12:24.108260 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.24 16:12:24.115517 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&, DB::CoordinationSettings const&) const @ 0x0000000015aed8cb
+7. DB::KeeperServer::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&) @ 0x0000000015a541bc
+8. DB::KeeperDispatcher::updateConfiguration(Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a1ea41
+9. DB::Context::updateKeeperConfiguration(Poco::Util::AbstractConfiguration const&) const @ 0x0000000013cfd5cc
+10. void std::__function::__policy_func<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>::__call_func[abi:fe210105]<DB::Keeper::main(std::vector<String, std::allocator<String>> const&)::$_8>(std::__function::__policy_storage const*, Poco::AutoPtr<Poco::Util::AbstractConfiguration>&&, bool) @ 0x000000000a3598d9
+11. DB::ConfigReloader::reloadIfNewer(bool, bool, bool, bool) @ 0x00000000120865db
+12. DB::ConfigReloader::ConfigReloader(std::basic_string_view<char, std::char_traits<char>>, std::vector<String, std::allocator<String>> const&, String const&, std::unique_ptr<zkutil::ZooKeeperNodeCache, std::default_delete<zkutil::ZooKeeperNodeCache>>&&, std::shared_ptr<Poco::Event> const&, std::function<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>&&) @ 0x0000000012084c6d
+13. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34ce28
+14. Poco::Util::Application::run() @ 0x00000000188a7ff1
+15. DB::Keeper::run() @ 0x000000000a3488ba
+16. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+17. main @ 0x000000000a345f1d
+18. __pow_finite @ 0x0000000000029d90
+19. __remainder_finite @ 0x0000000000029e40
+20. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.25 13:34:10.904320 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.25 13:34:10.924970 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::KeeperStateManager(int, String const&, String const&, Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::KeeperContext>) @ 0x0000000015ae8d53
+7. DB::KeeperServer::KeeperServer(std::shared_ptr<DB::KeeperConfigurationAndSettings> const&, Poco::Util::AbstractConfiguration const&, ConcurrentBoundedQueue<DB::KeeperResponseForSession>&, ConcurrentBoundedQueue<DB::CreateSnapshotTask>&, std::shared_ptr<DB::KeeperContext>, DB::KeeperSnapshotManagerS3&, std::function<void (unsigned long, DB::KeeperRequestForSession const&)>) @ 0x0000000015a448fd
+8. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a11d82
+9. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+10. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+11. Poco::Util::Application::run() @ 0x00000000188a7ff1
+12. DB::Keeper::run() @ 0x000000000a3488ba
+13. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+14. main @ 0x000000000a345f1d
+15. __pow_finite @ 0x0000000000029d90
+16. __remainder_finite @ 0x0000000000029e40
+17. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.25 13:34:10.950236 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.25 13:34:10.950646 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperServer::startup(Poco::Util::AbstractConfiguration const&, bool) @ 0x0000000015a4d917
+7. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a12202
+8. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+9. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+10. Poco::Util::Application::run() @ 0x00000000188a7ff1
+11. DB::Keeper::run() @ 0x000000000a3488ba
+12. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+13. main @ 0x000000000a345f1d
+14. __pow_finite @ 0x0000000000029d90
+15. __remainder_finite @ 0x0000000000029e40
+16. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.25 13:34:12.875224 [ 46 ] {} <Warning> RaftInstance: Election timeout, initiate leader election
+2026.12.25 13:34:12.899840 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.25 13:34:12.902783 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&, DB::CoordinationSettings const&) const @ 0x0000000015aed8cb
+7. DB::KeeperServer::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&) @ 0x0000000015a541bc
+8. DB::KeeperDispatcher::updateConfiguration(Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a1ea41
+9. DB::Context::updateKeeperConfiguration(Poco::Util::AbstractConfiguration const&) const @ 0x0000000013cfd5cc
+10. void std::__function::__policy_func<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>::__call_func[abi:fe210105]<DB::Keeper::main(std::vector<String, std::allocator<String>> const&)::$_8>(std::__function::__policy_storage const*, Poco::AutoPtr<Poco::Util::AbstractConfiguration>&&, bool) @ 0x000000000a3598d9
+11. DB::ConfigReloader::reloadIfNewer(bool, bool, bool, bool) @ 0x00000000120865db
+12. DB::ConfigReloader::ConfigReloader(std::basic_string_view<char, std::char_traits<char>>, std::vector<String, std::allocator<String>> const&, String const&, std::unique_ptr<zkutil::ZooKeeperNodeCache, std::default_delete<zkutil::ZooKeeperNodeCache>>&&, std::shared_ptr<Poco::Event> const&, std::function<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>&&) @ 0x0000000012084c6d
+13. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34ce28
+14. Poco::Util::Application::run() @ 0x00000000188a7ff1
+15. DB::Keeper::run() @ 0x000000000a3488ba
+16. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+17. main @ 0x000000000a345f1d
+18. __pow_finite @ 0x0000000000029d90
+19. __remainder_finite @ 0x0000000000029e40
+20. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.25 13:57:31.500294 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.25 13:57:31.501087 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::KeeperStateManager(int, String const&, String const&, Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::KeeperContext>) @ 0x0000000015ae8d53
+7. DB::KeeperServer::KeeperServer(std::shared_ptr<DB::KeeperConfigurationAndSettings> const&, Poco::Util::AbstractConfiguration const&, ConcurrentBoundedQueue<DB::KeeperResponseForSession>&, ConcurrentBoundedQueue<DB::CreateSnapshotTask>&, std::shared_ptr<DB::KeeperContext>, DB::KeeperSnapshotManagerS3&, std::function<void (unsigned long, DB::KeeperRequestForSession const&)>) @ 0x0000000015a448fd
+8. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a11d82
+9. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+10. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+11. Poco::Util::Application::run() @ 0x00000000188a7ff1
+12. DB::Keeper::run() @ 0x000000000a3488ba
+13. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+14. main @ 0x000000000a345f1d
+15. __pow_finite @ 0x0000000000029d90
+16. __remainder_finite @ 0x0000000000029e40
+17. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.25 13:57:31.555585 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.25 13:57:31.555798 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperServer::startup(Poco::Util::AbstractConfiguration const&, bool) @ 0x0000000015a4d917
+7. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a12202
+8. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+9. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+10. Poco::Util::Application::run() @ 0x00000000188a7ff1
+11. DB::Keeper::run() @ 0x000000000a3488ba
+12. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+13. main @ 0x000000000a345f1d
+14. __pow_finite @ 0x0000000000029d90
+15. __remainder_finite @ 0x0000000000029e40
+16. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.25 13:57:33.421828 [ 45 ] {} <Warning> RaftInstance: Election timeout, initiate leader election
+2026.12.25 13:57:33.531558 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.25 13:57:33.531875 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&, DB::CoordinationSettings const&) const @ 0x0000000015aed8cb
+7. DB::KeeperServer::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&) @ 0x0000000015a541bc
+8. DB::KeeperDispatcher::updateConfiguration(Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a1ea41
+9. DB::Context::updateKeeperConfiguration(Poco::Util::AbstractConfiguration const&) const @ 0x0000000013cfd5cc
+10. void std::__function::__policy_func<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>::__call_func[abi:fe210105]<DB::Keeper::main(std::vector<String, std::allocator<String>> const&)::$_8>(std::__function::__policy_storage const*, Poco::AutoPtr<Poco::Util::AbstractConfiguration>&&, bool) @ 0x000000000a3598d9
+11. DB::ConfigReloader::reloadIfNewer(bool, bool, bool, bool) @ 0x00000000120865db
+12. DB::ConfigReloader::ConfigReloader(std::basic_string_view<char, std::char_traits<char>>, std::vector<String, std::allocator<String>> const&, String const&, std::unique_ptr<zkutil::ZooKeeperNodeCache, std::default_delete<zkutil::ZooKeeperNodeCache>>&&, std::shared_ptr<Poco::Event> const&, std::function<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>&&) @ 0x0000000012084c6d
+13. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34ce28
+14. Poco::Util::Application::run() @ 0x00000000188a7ff1
+15. DB::Keeper::run() @ 0x000000000a3488ba
+16. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+17. main @ 0x000000000a345f1d
+18. __pow_finite @ 0x0000000000029d90
+19. __remainder_finite @ 0x0000000000029e40
+20. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.25 14:10:45.771944 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.25 14:10:45.772387 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::KeeperStateManager(int, String const&, String const&, Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::KeeperContext>) @ 0x0000000015ae8d53
+7. DB::KeeperServer::KeeperServer(std::shared_ptr<DB::KeeperConfigurationAndSettings> const&, Poco::Util::AbstractConfiguration const&, ConcurrentBoundedQueue<DB::KeeperResponseForSession>&, ConcurrentBoundedQueue<DB::CreateSnapshotTask>&, std::shared_ptr<DB::KeeperContext>, DB::KeeperSnapshotManagerS3&, std::function<void (unsigned long, DB::KeeperRequestForSession const&)>) @ 0x0000000015a448fd
+8. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a11d82
+9. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+10. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+11. Poco::Util::Application::run() @ 0x00000000188a7ff1
+12. DB::Keeper::run() @ 0x000000000a3488ba
+13. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+14. main @ 0x000000000a345f1d
+15. __pow_finite @ 0x0000000000029d90
+16. __remainder_finite @ 0x0000000000029e40
+17. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.25 14:10:45.774302 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.25 14:10:45.774477 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperServer::startup(Poco::Util::AbstractConfiguration const&, bool) @ 0x0000000015a4d917
+7. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a12202
+8. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+9. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+10. Poco::Util::Application::run() @ 0x00000000188a7ff1
+11. DB::Keeper::run() @ 0x000000000a3488ba
+12. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+13. main @ 0x000000000a345f1d
+14. __pow_finite @ 0x0000000000029d90
+15. __remainder_finite @ 0x0000000000029e40
+16. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.25 14:10:47.144504 [ 43 ] {} <Warning> RaftInstance: Election timeout, initiate leader election
+2026.12.25 14:10:47.178817 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.25 14:10:47.179202 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&, DB::CoordinationSettings const&) const @ 0x0000000015aed8cb
+7. DB::KeeperServer::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&) @ 0x0000000015a541bc
+8. DB::KeeperDispatcher::updateConfiguration(Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a1ea41
+9. DB::Context::updateKeeperConfiguration(Poco::Util::AbstractConfiguration const&) const @ 0x0000000013cfd5cc
+10. void std::__function::__policy_func<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>::__call_func[abi:fe210105]<DB::Keeper::main(std::vector<String, std::allocator<String>> const&)::$_8>(std::__function::__policy_storage const*, Poco::AutoPtr<Poco::Util::AbstractConfiguration>&&, bool) @ 0x000000000a3598d9
+11. DB::ConfigReloader::reloadIfNewer(bool, bool, bool, bool) @ 0x00000000120865db
+12. DB::ConfigReloader::ConfigReloader(std::basic_string_view<char, std::char_traits<char>>, std::vector<String, std::allocator<String>> const&, String const&, std::unique_ptr<zkutil::ZooKeeperNodeCache, std::default_delete<zkutil::ZooKeeperNodeCache>>&&, std::shared_ptr<Poco::Event> const&, std::function<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>&&) @ 0x0000000012084c6d
+13. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34ce28
+14. Poco::Util::Application::run() @ 0x00000000188a7ff1
+15. DB::Keeper::run() @ 0x000000000a3488ba
+16. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+17. main @ 0x000000000a345f1d
+18. __pow_finite @ 0x0000000000029d90
+19. __remainder_finite @ 0x0000000000029e40
+20. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.26 16:16:02.824506 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.26 16:16:02.871153 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::KeeperStateManager(int, String const&, String const&, Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::KeeperContext>) @ 0x0000000015ae8d53
+7. DB::KeeperServer::KeeperServer(std::shared_ptr<DB::KeeperConfigurationAndSettings> const&, Poco::Util::AbstractConfiguration const&, ConcurrentBoundedQueue<DB::KeeperResponseForSession>&, ConcurrentBoundedQueue<DB::CreateSnapshotTask>&, std::shared_ptr<DB::KeeperContext>, DB::KeeperSnapshotManagerS3&, std::function<void (unsigned long, DB::KeeperRequestForSession const&)>) @ 0x0000000015a448fd
+8. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a11d82
+9. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+10. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+11. Poco::Util::Application::run() @ 0x00000000188a7ff1
+12. DB::Keeper::run() @ 0x000000000a3488ba
+13. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+14. main @ 0x000000000a345f1d
+15. __pow_finite @ 0x0000000000029d90
+16. __remainder_finite @ 0x0000000000029e40
+17. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.26 16:16:02.918734 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.26 16:16:02.920644 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperServer::startup(Poco::Util::AbstractConfiguration const&, bool) @ 0x0000000015a4d917
+7. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a12202
+8. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+9. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+10. Poco::Util::Application::run() @ 0x00000000188a7ff1
+11. DB::Keeper::run() @ 0x000000000a3488ba
+12. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+13. main @ 0x000000000a345f1d
+14. __pow_finite @ 0x0000000000029d90
+15. __remainder_finite @ 0x0000000000029e40
+16. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.26 16:16:04.627743 [ 44 ] {} <Warning> RaftInstance: Election timeout, initiate leader election
+2026.12.26 16:16:04.714898 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.26 16:16:04.726057 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&, DB::CoordinationSettings const&) const @ 0x0000000015aed8cb
+7. DB::KeeperServer::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&) @ 0x0000000015a541bc
+8. DB::KeeperDispatcher::updateConfiguration(Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a1ea41
+9. DB::Context::updateKeeperConfiguration(Poco::Util::AbstractConfiguration const&) const @ 0x0000000013cfd5cc
+10. void std::__function::__policy_func<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>::__call_func[abi:fe210105]<DB::Keeper::main(std::vector<String, std::allocator<String>> const&)::$_8>(std::__function::__policy_storage const*, Poco::AutoPtr<Poco::Util::AbstractConfiguration>&&, bool) @ 0x000000000a3598d9
+11. DB::ConfigReloader::reloadIfNewer(bool, bool, bool, bool) @ 0x00000000120865db
+12. DB::ConfigReloader::ConfigReloader(std::basic_string_view<char, std::char_traits<char>>, std::vector<String, std::allocator<String>> const&, String const&, std::unique_ptr<zkutil::ZooKeeperNodeCache, std::default_delete<zkutil::ZooKeeperNodeCache>>&&, std::shared_ptr<Poco::Event> const&, std::function<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>&&) @ 0x0000000012084c6d
+13. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34ce28
+14. Poco::Util::Application::run() @ 0x00000000188a7ff1
+15. DB::Keeper::run() @ 0x000000000a3488ba
+16. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+17. main @ 0x000000000a345f1d
+18. __pow_finite @ 0x0000000000029d90
+19. __remainder_finite @ 0x0000000000029e40
+20. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.26 22:22:05.073322 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.26 22:22:05.123087 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::KeeperStateManager(int, String const&, String const&, Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::KeeperContext>) @ 0x0000000015ae8d53
+7. DB::KeeperServer::KeeperServer(std::shared_ptr<DB::KeeperConfigurationAndSettings> const&, Poco::Util::AbstractConfiguration const&, ConcurrentBoundedQueue<DB::KeeperResponseForSession>&, ConcurrentBoundedQueue<DB::CreateSnapshotTask>&, std::shared_ptr<DB::KeeperContext>, DB::KeeperSnapshotManagerS3&, std::function<void (unsigned long, DB::KeeperRequestForSession const&)>) @ 0x0000000015a448fd
+8. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a11d82
+9. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+10. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+11. Poco::Util::Application::run() @ 0x00000000188a7ff1
+12. DB::Keeper::run() @ 0x000000000a3488ba
+13. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+14. main @ 0x000000000a345f1d
+15. __pow_finite @ 0x0000000000029d90
+16. __remainder_finite @ 0x0000000000029e40
+17. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.26 22:22:05.241712 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.26 22:22:05.245416 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperServer::startup(Poco::Util::AbstractConfiguration const&, bool) @ 0x0000000015a4d917
+7. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a12202
+8. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+9. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+10. Poco::Util::Application::run() @ 0x00000000188a7ff1
+11. DB::Keeper::run() @ 0x000000000a3488ba
+12. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+13. main @ 0x000000000a345f1d
+14. __pow_finite @ 0x0000000000029d90
+15. __remainder_finite @ 0x0000000000029e40
+16. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.26 22:22:07.321697 [ 46 ] {} <Warning> RaftInstance: Election timeout, initiate leader election
+2026.12.26 22:22:07.425523 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.26 22:22:07.435977 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&, DB::CoordinationSettings const&) const @ 0x0000000015aed8cb
+7. DB::KeeperServer::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&) @ 0x0000000015a541bc
+8. DB::KeeperDispatcher::updateConfiguration(Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a1ea41
+9. DB::Context::updateKeeperConfiguration(Poco::Util::AbstractConfiguration const&) const @ 0x0000000013cfd5cc
+10. void std::__function::__policy_func<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>::__call_func[abi:fe210105]<DB::Keeper::main(std::vector<String, std::allocator<String>> const&)::$_8>(std::__function::__policy_storage const*, Poco::AutoPtr<Poco::Util::AbstractConfiguration>&&, bool) @ 0x000000000a3598d9
+11. DB::ConfigReloader::reloadIfNewer(bool, bool, bool, bool) @ 0x00000000120865db
+12. DB::ConfigReloader::ConfigReloader(std::basic_string_view<char, std::char_traits<char>>, std::vector<String, std::allocator<String>> const&, String const&, std::unique_ptr<zkutil::ZooKeeperNodeCache, std::default_delete<zkutil::ZooKeeperNodeCache>>&&, std::shared_ptr<Poco::Event> const&, std::function<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>&&) @ 0x0000000012084c6d
+13. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34ce28
+14. Poco::Util::Application::run() @ 0x00000000188a7ff1
+15. DB::Keeper::run() @ 0x000000000a3488ba
+16. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+17. main @ 0x000000000a345f1d
+18. __pow_finite @ 0x0000000000029d90
+19. __remainder_finite @ 0x0000000000029e40
+20. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.26 23:32:03.391545 [ 48 ] {} <Error> RaftInstance: failed to accept a rpc connection due to error 125, Operation canceled
+2026.12.27 06:58:04.235213 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 06:58:04.275063 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::KeeperStateManager(int, String const&, String const&, Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::KeeperContext>) @ 0x0000000015ae8d53
+7. DB::KeeperServer::KeeperServer(std::shared_ptr<DB::KeeperConfigurationAndSettings> const&, Poco::Util::AbstractConfiguration const&, ConcurrentBoundedQueue<DB::KeeperResponseForSession>&, ConcurrentBoundedQueue<DB::CreateSnapshotTask>&, std::shared_ptr<DB::KeeperContext>, DB::KeeperSnapshotManagerS3&, std::function<void (unsigned long, DB::KeeperRequestForSession const&)>) @ 0x0000000015a448fd
+8. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a11d82
+9. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+10. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+11. Poco::Util::Application::run() @ 0x00000000188a7ff1
+12. DB::Keeper::run() @ 0x000000000a3488ba
+13. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+14. main @ 0x000000000a345f1d
+15. __pow_finite @ 0x0000000000029d90
+16. __remainder_finite @ 0x0000000000029e40
+17. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 06:58:04.345142 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 06:58:04.346074 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperServer::startup(Poco::Util::AbstractConfiguration const&, bool) @ 0x0000000015a4d917
+7. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a12202
+8. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+9. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+10. Poco::Util::Application::run() @ 0x00000000188a7ff1
+11. DB::Keeper::run() @ 0x000000000a3488ba
+12. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+13. main @ 0x000000000a345f1d
+14. __pow_finite @ 0x0000000000029d90
+15. __remainder_finite @ 0x0000000000029e40
+16. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 06:58:05.719861 [ 47 ] {} <Warning> RaftInstance: Election timeout, initiate leader election
+2026.12.27 06:58:05.785951 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 06:58:05.791917 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&, DB::CoordinationSettings const&) const @ 0x0000000015aed8cb
+7. DB::KeeperServer::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&) @ 0x0000000015a541bc
+8. DB::KeeperDispatcher::updateConfiguration(Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a1ea41
+9. DB::Context::updateKeeperConfiguration(Poco::Util::AbstractConfiguration const&) const @ 0x0000000013cfd5cc
+10. void std::__function::__policy_func<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>::__call_func[abi:fe210105]<DB::Keeper::main(std::vector<String, std::allocator<String>> const&)::$_8>(std::__function::__policy_storage const*, Poco::AutoPtr<Poco::Util::AbstractConfiguration>&&, bool) @ 0x000000000a3598d9
+11. DB::ConfigReloader::reloadIfNewer(bool, bool, bool, bool) @ 0x00000000120865db
+12. DB::ConfigReloader::ConfigReloader(std::basic_string_view<char, std::char_traits<char>>, std::vector<String, std::allocator<String>> const&, String const&, std::unique_ptr<zkutil::ZooKeeperNodeCache, std::default_delete<zkutil::ZooKeeperNodeCache>>&&, std::shared_ptr<Poco::Event> const&, std::function<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>&&) @ 0x0000000012084c6d
+13. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34ce28
+14. Poco::Util::Application::run() @ 0x00000000188a7ff1
+15. DB::Keeper::run() @ 0x000000000a3488ba
+16. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+17. main @ 0x000000000a345f1d
+18. __pow_finite @ 0x0000000000029d90
+19. __remainder_finite @ 0x0000000000029e40
+20. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 09:54:17.849231 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 09:54:17.856141 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::KeeperStateManager(int, String const&, String const&, Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::KeeperContext>) @ 0x0000000015ae8d53
+7. DB::KeeperServer::KeeperServer(std::shared_ptr<DB::KeeperConfigurationAndSettings> const&, Poco::Util::AbstractConfiguration const&, ConcurrentBoundedQueue<DB::KeeperResponseForSession>&, ConcurrentBoundedQueue<DB::CreateSnapshotTask>&, std::shared_ptr<DB::KeeperContext>, DB::KeeperSnapshotManagerS3&, std::function<void (unsigned long, DB::KeeperRequestForSession const&)>) @ 0x0000000015a448fd
+8. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a11d82
+9. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+10. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+11. Poco::Util::Application::run() @ 0x00000000188a7ff1
+12. DB::Keeper::run() @ 0x000000000a3488ba
+13. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+14. main @ 0x000000000a345f1d
+15. __pow_finite @ 0x0000000000029d90
+16. __remainder_finite @ 0x0000000000029e40
+17. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 09:54:17.867557 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 09:54:17.867882 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperServer::startup(Poco::Util::AbstractConfiguration const&, bool) @ 0x0000000015a4d917
+7. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a12202
+8. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+9. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+10. Poco::Util::Application::run() @ 0x00000000188a7ff1
+11. DB::Keeper::run() @ 0x000000000a3488ba
+12. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+13. main @ 0x000000000a345f1d
+14. __pow_finite @ 0x0000000000029d90
+15. __remainder_finite @ 0x0000000000029e40
+16. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 09:54:19.366918 [ 45 ] {} <Warning> RaftInstance: Election timeout, initiate leader election
+2026.12.27 09:54:19.422954 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 09:54:19.424618 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&, DB::CoordinationSettings const&) const @ 0x0000000015aed8cb
+7. DB::KeeperServer::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&) @ 0x0000000015a541bc
+8. DB::KeeperDispatcher::updateConfiguration(Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a1ea41
+9. DB::Context::updateKeeperConfiguration(Poco::Util::AbstractConfiguration const&) const @ 0x0000000013cfd5cc
+10. void std::__function::__policy_func<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>::__call_func[abi:fe210105]<DB::Keeper::main(std::vector<String, std::allocator<String>> const&)::$_8>(std::__function::__policy_storage const*, Poco::AutoPtr<Poco::Util::AbstractConfiguration>&&, bool) @ 0x000000000a3598d9
+11. DB::ConfigReloader::reloadIfNewer(bool, bool, bool, bool) @ 0x00000000120865db
+12. DB::ConfigReloader::ConfigReloader(std::basic_string_view<char, std::char_traits<char>>, std::vector<String, std::allocator<String>> const&, String const&, std::unique_ptr<zkutil::ZooKeeperNodeCache, std::default_delete<zkutil::ZooKeeperNodeCache>>&&, std::shared_ptr<Poco::Event> const&, std::function<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>&&) @ 0x0000000012084c6d
+13. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34ce28
+14. Poco::Util::Application::run() @ 0x00000000188a7ff1
+15. DB::Keeper::run() @ 0x000000000a3488ba
+16. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+17. main @ 0x000000000a345f1d
+18. __pow_finite @ 0x0000000000029d90
+19. __remainder_finite @ 0x0000000000029e40
+20. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 16:09:48.166963 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 16:09:48.199317 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::KeeperStateManager(int, String const&, String const&, Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::KeeperContext>) @ 0x0000000015ae8d53
+7. DB::KeeperServer::KeeperServer(std::shared_ptr<DB::KeeperConfigurationAndSettings> const&, Poco::Util::AbstractConfiguration const&, ConcurrentBoundedQueue<DB::KeeperResponseForSession>&, ConcurrentBoundedQueue<DB::CreateSnapshotTask>&, std::shared_ptr<DB::KeeperContext>, DB::KeeperSnapshotManagerS3&, std::function<void (unsigned long, DB::KeeperRequestForSession const&)>) @ 0x0000000015a448fd
+8. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a11d82
+9. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+10. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+11. Poco::Util::Application::run() @ 0x00000000188a7ff1
+12. DB::Keeper::run() @ 0x000000000a3488ba
+13. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+14. main @ 0x000000000a345f1d
+15. __pow_finite @ 0x0000000000029d90
+16. __remainder_finite @ 0x0000000000029e40
+17. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 16:09:48.258310 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 16:09:48.259125 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperServer::startup(Poco::Util::AbstractConfiguration const&, bool) @ 0x0000000015a4d917
+7. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a12202
+8. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+9. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+10. Poco::Util::Application::run() @ 0x00000000188a7ff1
+11. DB::Keeper::run() @ 0x000000000a3488ba
+12. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+13. main @ 0x000000000a345f1d
+14. __pow_finite @ 0x0000000000029d90
+15. __remainder_finite @ 0x0000000000029e40
+16. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 16:09:49.740054 [ 48 ] {} <Warning> RaftInstance: Election timeout, initiate leader election
+2026.12.27 16:09:49.801897 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 16:09:49.813754 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&, DB::CoordinationSettings const&) const @ 0x0000000015aed8cb
+7. DB::KeeperServer::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&) @ 0x0000000015a541bc
+8. DB::KeeperDispatcher::updateConfiguration(Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a1ea41
+9. DB::Context::updateKeeperConfiguration(Poco::Util::AbstractConfiguration const&) const @ 0x0000000013cfd5cc
+10. void std::__function::__policy_func<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>::__call_func[abi:fe210105]<DB::Keeper::main(std::vector<String, std::allocator<String>> const&)::$_8>(std::__function::__policy_storage const*, Poco::AutoPtr<Poco::Util::AbstractConfiguration>&&, bool) @ 0x000000000a3598d9
+11. DB::ConfigReloader::reloadIfNewer(bool, bool, bool, bool) @ 0x00000000120865db
+12. DB::ConfigReloader::ConfigReloader(std::basic_string_view<char, std::char_traits<char>>, std::vector<String, std::allocator<String>> const&, String const&, std::unique_ptr<zkutil::ZooKeeperNodeCache, std::default_delete<zkutil::ZooKeeperNodeCache>>&&, std::shared_ptr<Poco::Event> const&, std::function<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>&&) @ 0x0000000012084c6d
+13. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34ce28
+14. Poco::Util::Application::run() @ 0x00000000188a7ff1
+15. DB::Keeper::run() @ 0x000000000a3488ba
+16. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+17. main @ 0x000000000a345f1d
+18. __pow_finite @ 0x0000000000029d90
+19. __remainder_finite @ 0x0000000000029e40
+20. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 19:06:57.101716 [ 61 ] {} <Error> RaftInstance: failed to accept a rpc connection due to error 125, Operation canceled
+2026.12.27 19:18:19.488130 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 19:18:19.493614 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::KeeperStateManager(int, String const&, String const&, Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::KeeperContext>) @ 0x0000000015ae8d53
+7. DB::KeeperServer::KeeperServer(std::shared_ptr<DB::KeeperConfigurationAndSettings> const&, Poco::Util::AbstractConfiguration const&, ConcurrentBoundedQueue<DB::KeeperResponseForSession>&, ConcurrentBoundedQueue<DB::CreateSnapshotTask>&, std::shared_ptr<DB::KeeperContext>, DB::KeeperSnapshotManagerS3&, std::function<void (unsigned long, DB::KeeperRequestForSession const&)>) @ 0x0000000015a448fd
+8. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a11d82
+9. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+10. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+11. Poco::Util::Application::run() @ 0x00000000188a7ff1
+12. DB::Keeper::run() @ 0x000000000a3488ba
+13. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+14. main @ 0x000000000a345f1d
+15. __pow_finite @ 0x0000000000029d90
+16. __remainder_finite @ 0x0000000000029e40
+17. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 19:18:19.506460 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 19:18:19.506719 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperServer::startup(Poco::Util::AbstractConfiguration const&, bool) @ 0x0000000015a4d917
+7. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a12202
+8. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+9. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+10. Poco::Util::Application::run() @ 0x00000000188a7ff1
+11. DB::Keeper::run() @ 0x000000000a3488ba
+12. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+13. main @ 0x000000000a345f1d
+14. __pow_finite @ 0x0000000000029d90
+15. __remainder_finite @ 0x0000000000029e40
+16. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 19:18:21.719814 [ 45 ] {} <Warning> RaftInstance: Election timeout, initiate leader election
+2026.12.27 19:18:21.775438 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 19:18:21.776809 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&, DB::CoordinationSettings const&) const @ 0x0000000015aed8cb
+7. DB::KeeperServer::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&) @ 0x0000000015a541bc
+8. DB::KeeperDispatcher::updateConfiguration(Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a1ea41
+9. DB::Context::updateKeeperConfiguration(Poco::Util::AbstractConfiguration const&) const @ 0x0000000013cfd5cc
+10. void std::__function::__policy_func<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>::__call_func[abi:fe210105]<DB::Keeper::main(std::vector<String, std::allocator<String>> const&)::$_8>(std::__function::__policy_storage const*, Poco::AutoPtr<Poco::Util::AbstractConfiguration>&&, bool) @ 0x000000000a3598d9
+11. DB::ConfigReloader::reloadIfNewer(bool, bool, bool, bool) @ 0x00000000120865db
+12. DB::ConfigReloader::ConfigReloader(std::basic_string_view<char, std::char_traits<char>>, std::vector<String, std::allocator<String>> const&, String const&, std::unique_ptr<zkutil::ZooKeeperNodeCache, std::default_delete<zkutil::ZooKeeperNodeCache>>&&, std::shared_ptr<Poco::Event> const&, std::function<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>&&) @ 0x0000000012084c6d
+13. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34ce28
+14. Poco::Util::Application::run() @ 0x00000000188a7ff1
+15. DB::Keeper::run() @ 0x000000000a3488ba
+16. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+17. main @ 0x000000000a345f1d
+18. __pow_finite @ 0x0000000000029d90
+19. __remainder_finite @ 0x0000000000029e40
+20. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 19:19:16.892752 [ 50 ] {} <Error> RaftInstance: failed to accept a rpc connection due to error 125, Operation canceled
+2026.12.27 19:19:37.123757 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 19:19:37.124995 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::KeeperStateManager(int, String const&, String const&, Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::KeeperContext>) @ 0x0000000015ae8d53
+7. DB::KeeperServer::KeeperServer(std::shared_ptr<DB::KeeperConfigurationAndSettings> const&, Poco::Util::AbstractConfiguration const&, ConcurrentBoundedQueue<DB::KeeperResponseForSession>&, ConcurrentBoundedQueue<DB::CreateSnapshotTask>&, std::shared_ptr<DB::KeeperContext>, DB::KeeperSnapshotManagerS3&, std::function<void (unsigned long, DB::KeeperRequestForSession const&)>) @ 0x0000000015a448fd
+8. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a11d82
+9. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+10. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+11. Poco::Util::Application::run() @ 0x00000000188a7ff1
+12. DB::Keeper::run() @ 0x000000000a3488ba
+13. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+14. main @ 0x000000000a345f1d
+15. __pow_finite @ 0x0000000000029d90
+16. __remainder_finite @ 0x0000000000029e40
+17. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 19:19:37.129665 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 19:19:37.129843 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperServer::startup(Poco::Util::AbstractConfiguration const&, bool) @ 0x0000000015a4d917
+7. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a12202
+8. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+9. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+10. Poco::Util::Application::run() @ 0x00000000188a7ff1
+11. DB::Keeper::run() @ 0x000000000a3488ba
+12. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+13. main @ 0x000000000a345f1d
+14. __pow_finite @ 0x0000000000029d90
+15. __remainder_finite @ 0x0000000000029e40
+16. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 19:19:38.892747 [ 44 ] {} <Warning> RaftInstance: Election timeout, initiate leader election
+2026.12.27 19:19:38.941450 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 19:19:38.941772 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&, DB::CoordinationSettings const&) const @ 0x0000000015aed8cb
+7. DB::KeeperServer::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&) @ 0x0000000015a541bc
+8. DB::KeeperDispatcher::updateConfiguration(Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a1ea41
+9. DB::Context::updateKeeperConfiguration(Poco::Util::AbstractConfiguration const&) const @ 0x0000000013cfd5cc
+10. void std::__function::__policy_func<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>::__call_func[abi:fe210105]<DB::Keeper::main(std::vector<String, std::allocator<String>> const&)::$_8>(std::__function::__policy_storage const*, Poco::AutoPtr<Poco::Util::AbstractConfiguration>&&, bool) @ 0x000000000a3598d9
+11. DB::ConfigReloader::reloadIfNewer(bool, bool, bool, bool) @ 0x00000000120865db
+12. DB::ConfigReloader::ConfigReloader(std::basic_string_view<char, std::char_traits<char>>, std::vector<String, std::allocator<String>> const&, String const&, std::unique_ptr<zkutil::ZooKeeperNodeCache, std::default_delete<zkutil::ZooKeeperNodeCache>>&&, std::shared_ptr<Poco::Event> const&, std::function<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>&&) @ 0x0000000012084c6d
+13. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34ce28
+14. Poco::Util::Application::run() @ 0x00000000188a7ff1
+15. DB::Keeper::run() @ 0x000000000a3488ba
+16. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+17. main @ 0x000000000a345f1d
+18. __pow_finite @ 0x0000000000029d90
+19. __remainder_finite @ 0x0000000000029e40
+20. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 19:36:22.492894 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 19:36:22.493219 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::KeeperStateManager(int, String const&, String const&, Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::KeeperContext>) @ 0x0000000015ae8d53
+7. DB::KeeperServer::KeeperServer(std::shared_ptr<DB::KeeperConfigurationAndSettings> const&, Poco::Util::AbstractConfiguration const&, ConcurrentBoundedQueue<DB::KeeperResponseForSession>&, ConcurrentBoundedQueue<DB::CreateSnapshotTask>&, std::shared_ptr<DB::KeeperContext>, DB::KeeperSnapshotManagerS3&, std::function<void (unsigned long, DB::KeeperRequestForSession const&)>) @ 0x0000000015a448fd
+8. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a11d82
+9. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+10. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+11. Poco::Util::Application::run() @ 0x00000000188a7ff1
+12. DB::Keeper::run() @ 0x000000000a3488ba
+13. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+14. main @ 0x000000000a345f1d
+15. __pow_finite @ 0x0000000000029d90
+16. __remainder_finite @ 0x0000000000029e40
+17. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 19:36:22.493388 [ 1 ] {} <Warning> KeeperLogStore: No logs exists in /var/lib/clickhouse/coordination/log. It's Ok if it's the first run of clickhouse-keeper.
+2026.12.27 19:36:22.493997 [ 1 ] {} <Warning> KeeperLogStore: Removing all changelogs
+2026.12.27 19:36:22.495629 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 19:36:22.495801 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperServer::startup(Poco::Util::AbstractConfiguration const&, bool) @ 0x0000000015a4d917
+7. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a12202
+8. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+9. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+10. Poco::Util::Application::run() @ 0x00000000188a7ff1
+11. DB::Keeper::run() @ 0x000000000a3488ba
+12. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+13. main @ 0x000000000a345f1d
+14. __pow_finite @ 0x0000000000029d90
+15. __remainder_finite @ 0x0000000000029e40
+16. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 19:36:23.906526 [ 46 ] {} <Warning> RaftInstance: Election timeout, initiate leader election
+2026.12.27 19:36:23.935564 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 19:36:23.935884 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&, DB::CoordinationSettings const&) const @ 0x0000000015aed8cb
+7. DB::KeeperServer::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&) @ 0x0000000015a541bc
+8. DB::KeeperDispatcher::updateConfiguration(Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a1ea41
+9. DB::Context::updateKeeperConfiguration(Poco::Util::AbstractConfiguration const&) const @ 0x0000000013cfd5cc
+10. void std::__function::__policy_func<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>::__call_func[abi:fe210105]<DB::Keeper::main(std::vector<String, std::allocator<String>> const&)::$_8>(std::__function::__policy_storage const*, Poco::AutoPtr<Poco::Util::AbstractConfiguration>&&, bool) @ 0x000000000a3598d9
+11. DB::ConfigReloader::reloadIfNewer(bool, bool, bool, bool) @ 0x00000000120865db
+12. DB::ConfigReloader::ConfigReloader(std::basic_string_view<char, std::char_traits<char>>, std::vector<String, std::allocator<String>> const&, String const&, std::unique_ptr<zkutil::ZooKeeperNodeCache, std::default_delete<zkutil::ZooKeeperNodeCache>>&&, std::shared_ptr<Poco::Event> const&, std::function<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>&&) @ 0x0000000012084c6d
+13. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34ce28
+14. Poco::Util::Application::run() @ 0x00000000188a7ff1
+15. DB::Keeper::run() @ 0x000000000a3488ba
+16. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+17. main @ 0x000000000a345f1d
+18. __pow_finite @ 0x0000000000029d90
+19. __remainder_finite @ 0x0000000000029e40
+20. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 19:57:58.637997 [ 49 ] {} <Error> RaftInstance: failed to accept a rpc connection due to error 125, Operation canceled
+2026.12.27 19:58:28.821866 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 19:58:28.822295 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::KeeperStateManager(int, String const&, String const&, Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::KeeperContext>) @ 0x0000000015ae8d53
+7. DB::KeeperServer::KeeperServer(std::shared_ptr<DB::KeeperConfigurationAndSettings> const&, Poco::Util::AbstractConfiguration const&, ConcurrentBoundedQueue<DB::KeeperResponseForSession>&, ConcurrentBoundedQueue<DB::CreateSnapshotTask>&, std::shared_ptr<DB::KeeperContext>, DB::KeeperSnapshotManagerS3&, std::function<void (unsigned long, DB::KeeperRequestForSession const&)>) @ 0x0000000015a448fd
+8. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a11d82
+9. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+10. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+11. Poco::Util::Application::run() @ 0x00000000188a7ff1
+12. DB::Keeper::run() @ 0x000000000a3488ba
+13. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+14. main @ 0x000000000a345f1d
+15. __pow_finite @ 0x0000000000029d90
+16. __remainder_finite @ 0x0000000000029e40
+17. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 19:58:28.827362 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 19:58:28.827566 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperServer::startup(Poco::Util::AbstractConfiguration const&, bool) @ 0x0000000015a4d917
+7. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a12202
+8. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+9. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+10. Poco::Util::Application::run() @ 0x00000000188a7ff1
+11. DB::Keeper::run() @ 0x000000000a3488ba
+12. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+13. main @ 0x000000000a345f1d
+14. __pow_finite @ 0x0000000000029d90
+15. __remainder_finite @ 0x0000000000029e40
+16. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 19:58:30.859073 [ 45 ] {} <Warning> RaftInstance: Election timeout, initiate leader election
+2026.12.27 19:58:30.890963 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 19:58:30.891348 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&, DB::CoordinationSettings const&) const @ 0x0000000015aed8cb
+7. DB::KeeperServer::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&) @ 0x0000000015a541bc
+8. DB::KeeperDispatcher::updateConfiguration(Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a1ea41
+9. DB::Context::updateKeeperConfiguration(Poco::Util::AbstractConfiguration const&) const @ 0x0000000013cfd5cc
+10. void std::__function::__policy_func<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>::__call_func[abi:fe210105]<DB::Keeper::main(std::vector<String, std::allocator<String>> const&)::$_8>(std::__function::__policy_storage const*, Poco::AutoPtr<Poco::Util::AbstractConfiguration>&&, bool) @ 0x000000000a3598d9
+11. DB::ConfigReloader::reloadIfNewer(bool, bool, bool, bool) @ 0x00000000120865db
+12. DB::ConfigReloader::ConfigReloader(std::basic_string_view<char, std::char_traits<char>>, std::vector<String, std::allocator<String>> const&, String const&, std::unique_ptr<zkutil::ZooKeeperNodeCache, std::default_delete<zkutil::ZooKeeperNodeCache>>&&, std::shared_ptr<Poco::Event> const&, std::function<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>&&) @ 0x0000000012084c6d
+13. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34ce28
+14. Poco::Util::Application::run() @ 0x00000000188a7ff1
+15. DB::Keeper::run() @ 0x000000000a3488ba
+16. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+17. main @ 0x000000000a345f1d
+18. __pow_finite @ 0x0000000000029d90
+19. __remainder_finite @ 0x0000000000029e40
+20. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 20:05:13.267036 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 20:05:13.267701 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::KeeperStateManager(int, String const&, String const&, Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::KeeperContext>) @ 0x0000000015ae8d53
+7. DB::KeeperServer::KeeperServer(std::shared_ptr<DB::KeeperConfigurationAndSettings> const&, Poco::Util::AbstractConfiguration const&, ConcurrentBoundedQueue<DB::KeeperResponseForSession>&, ConcurrentBoundedQueue<DB::CreateSnapshotTask>&, std::shared_ptr<DB::KeeperContext>, DB::KeeperSnapshotManagerS3&, std::function<void (unsigned long, DB::KeeperRequestForSession const&)>) @ 0x0000000015a448fd
+8. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a11d82
+9. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+10. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+11. Poco::Util::Application::run() @ 0x00000000188a7ff1
+12. DB::Keeper::run() @ 0x000000000a3488ba
+13. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+14. main @ 0x000000000a345f1d
+15. __pow_finite @ 0x0000000000029d90
+16. __remainder_finite @ 0x0000000000029e40
+17. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 20:05:13.268042 [ 1 ] {} <Warning> KeeperLogStore: No logs exists in /var/lib/clickhouse/coordination/log. It's Ok if it's the first run of clickhouse-keeper.
+2026.12.27 20:05:13.268532 [ 1 ] {} <Warning> KeeperLogStore: Removing all changelogs
+2026.12.27 20:05:13.270922 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 20:05:13.271290 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperServer::startup(Poco::Util::AbstractConfiguration const&, bool) @ 0x0000000015a4d917
+7. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a12202
+8. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+9. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+10. Poco::Util::Application::run() @ 0x00000000188a7ff1
+11. DB::Keeper::run() @ 0x000000000a3488ba
+12. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+13. main @ 0x000000000a345f1d
+14. __pow_finite @ 0x0000000000029d90
+15. __remainder_finite @ 0x0000000000029e40
+16. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 20:05:14.751455 [ 44 ] {} <Warning> RaftInstance: Election timeout, initiate leader election
+2026.12.27 20:05:14.781517 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 20:05:14.781805 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&, DB::CoordinationSettings const&) const @ 0x0000000015aed8cb
+7. DB::KeeperServer::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&) @ 0x0000000015a541bc
+8. DB::KeeperDispatcher::updateConfiguration(Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a1ea41
+9. DB::Context::updateKeeperConfiguration(Poco::Util::AbstractConfiguration const&) const @ 0x0000000013cfd5cc
+10. void std::__function::__policy_func<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>::__call_func[abi:fe210105]<DB::Keeper::main(std::vector<String, std::allocator<String>> const&)::$_8>(std::__function::__policy_storage const*, Poco::AutoPtr<Poco::Util::AbstractConfiguration>&&, bool) @ 0x000000000a3598d9
+11. DB::ConfigReloader::reloadIfNewer(bool, bool, bool, bool) @ 0x00000000120865db
+12. DB::ConfigReloader::ConfigReloader(std::basic_string_view<char, std::char_traits<char>>, std::vector<String, std::allocator<String>> const&, String const&, std::unique_ptr<zkutil::ZooKeeperNodeCache, std::default_delete<zkutil::ZooKeeperNodeCache>>&&, std::shared_ptr<Poco::Event> const&, std::function<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>&&) @ 0x0000000012084c6d
+13. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34ce28
+14. Poco::Util::Application::run() @ 0x00000000188a7ff1
+15. DB::Keeper::run() @ 0x000000000a3488ba
+16. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+17. main @ 0x000000000a345f1d
+18. __pow_finite @ 0x0000000000029d90
+19. __remainder_finite @ 0x0000000000029e40
+20. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 20:21:22.727187 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 20:21:22.727548 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::KeeperStateManager(int, String const&, String const&, Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::KeeperContext>) @ 0x0000000015ae8d53
+7. DB::KeeperServer::KeeperServer(std::shared_ptr<DB::KeeperConfigurationAndSettings> const&, Poco::Util::AbstractConfiguration const&, ConcurrentBoundedQueue<DB::KeeperResponseForSession>&, ConcurrentBoundedQueue<DB::CreateSnapshotTask>&, std::shared_ptr<DB::KeeperContext>, DB::KeeperSnapshotManagerS3&, std::function<void (unsigned long, DB::KeeperRequestForSession const&)>) @ 0x0000000015a448fd
+8. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a11d82
+9. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+10. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+11. Poco::Util::Application::run() @ 0x00000000188a7ff1
+12. DB::Keeper::run() @ 0x000000000a3488ba
+13. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+14. main @ 0x000000000a345f1d
+15. __pow_finite @ 0x0000000000029d90
+16. __remainder_finite @ 0x0000000000029e40
+17. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 20:21:22.728159 [ 1 ] {} <Warning> KeeperLogStore: No logs exists in /var/lib/clickhouse/coordination/log. It's Ok if it's the first run of clickhouse-keeper.
+2026.12.27 20:21:22.728997 [ 1 ] {} <Warning> KeeperLogStore: Removing all changelogs
+2026.12.27 20:21:22.734360 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 20:21:22.736873 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperServer::startup(Poco::Util::AbstractConfiguration const&, bool) @ 0x0000000015a4d917
+7. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a12202
+8. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+9. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+10. Poco::Util::Application::run() @ 0x00000000188a7ff1
+11. DB::Keeper::run() @ 0x000000000a3488ba
+12. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+13. main @ 0x000000000a345f1d
+14. __pow_finite @ 0x0000000000029d90
+15. __remainder_finite @ 0x0000000000029e40
+16. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 20:21:24.210554 [ 47 ] {} <Warning> RaftInstance: Election timeout, initiate leader election
+2026.12.27 20:21:24.254793 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 20:21:24.256596 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&, DB::CoordinationSettings const&) const @ 0x0000000015aed8cb
+7. DB::KeeperServer::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&) @ 0x0000000015a541bc
+8. DB::KeeperDispatcher::updateConfiguration(Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a1ea41
+9. DB::Context::updateKeeperConfiguration(Poco::Util::AbstractConfiguration const&) const @ 0x0000000013cfd5cc
+10. void std::__function::__policy_func<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>::__call_func[abi:fe210105]<DB::Keeper::main(std::vector<String, std::allocator<String>> const&)::$_8>(std::__function::__policy_storage const*, Poco::AutoPtr<Poco::Util::AbstractConfiguration>&&, bool) @ 0x000000000a3598d9
+11. DB::ConfigReloader::reloadIfNewer(bool, bool, bool, bool) @ 0x00000000120865db
+12. DB::ConfigReloader::ConfigReloader(std::basic_string_view<char, std::char_traits<char>>, std::vector<String, std::allocator<String>> const&, String const&, std::unique_ptr<zkutil::ZooKeeperNodeCache, std::default_delete<zkutil::ZooKeeperNodeCache>>&&, std::shared_ptr<Poco::Event> const&, std::function<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>&&) @ 0x0000000012084c6d
+13. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34ce28
+14. Poco::Util::Application::run() @ 0x00000000188a7ff1
+15. DB::Keeper::run() @ 0x000000000a3488ba
+16. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+17. main @ 0x000000000a345f1d
+18. __pow_finite @ 0x0000000000029d90
+19. __remainder_finite @ 0x0000000000029e40
+20. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 20:22:39.363643 [ 51 ] {} <Error> RaftInstance: failed to accept a rpc connection due to error 125, Operation canceled
+2026.12.27 20:22:59.706630 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 20:22:59.707329 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::KeeperStateManager(int, String const&, String const&, Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::KeeperContext>) @ 0x0000000015ae8d53
+7. DB::KeeperServer::KeeperServer(std::shared_ptr<DB::KeeperConfigurationAndSettings> const&, Poco::Util::AbstractConfiguration const&, ConcurrentBoundedQueue<DB::KeeperResponseForSession>&, ConcurrentBoundedQueue<DB::CreateSnapshotTask>&, std::shared_ptr<DB::KeeperContext>, DB::KeeperSnapshotManagerS3&, std::function<void (unsigned long, DB::KeeperRequestForSession const&)>) @ 0x0000000015a448fd
+8. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a11d82
+9. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+10. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+11. Poco::Util::Application::run() @ 0x00000000188a7ff1
+12. DB::Keeper::run() @ 0x000000000a3488ba
+13. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+14. main @ 0x000000000a345f1d
+15. __pow_finite @ 0x0000000000029d90
+16. __remainder_finite @ 0x0000000000029e40
+17. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 20:22:59.708468 [ 1 ] {} <Warning> KeeperLogStore: No logs exists in /var/lib/clickhouse/coordination/log. It's Ok if it's the first run of clickhouse-keeper.
+2026.12.27 20:22:59.708657 [ 1 ] {} <Warning> KeeperLogStore: Removing all changelogs
+2026.12.27 20:22:59.712801 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 20:22:59.712966 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperServer::startup(Poco::Util::AbstractConfiguration const&, bool) @ 0x0000000015a4d917
+7. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a12202
+8. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+9. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+10. Poco::Util::Application::run() @ 0x00000000188a7ff1
+11. DB::Keeper::run() @ 0x000000000a3488ba
+12. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+13. main @ 0x000000000a345f1d
+14. __pow_finite @ 0x0000000000029d90
+15. __remainder_finite @ 0x0000000000029e40
+16. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 20:23:01.207187 [ 45 ] {} <Warning> RaftInstance: Election timeout, initiate leader election
+2026.12.27 20:23:01.226430 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.27 20:23:01.227587 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&, DB::CoordinationSettings const&) const @ 0x0000000015aed8cb
+7. DB::KeeperServer::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&) @ 0x0000000015a541bc
+8. DB::KeeperDispatcher::updateConfiguration(Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a1ea41
+9. DB::Context::updateKeeperConfiguration(Poco::Util::AbstractConfiguration const&) const @ 0x0000000013cfd5cc
+10. void std::__function::__policy_func<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>::__call_func[abi:fe210105]<DB::Keeper::main(std::vector<String, std::allocator<String>> const&)::$_8>(std::__function::__policy_storage const*, Poco::AutoPtr<Poco::Util::AbstractConfiguration>&&, bool) @ 0x000000000a3598d9
+11. DB::ConfigReloader::reloadIfNewer(bool, bool, bool, bool) @ 0x00000000120865db
+12. DB::ConfigReloader::ConfigReloader(std::basic_string_view<char, std::char_traits<char>>, std::vector<String, std::allocator<String>> const&, String const&, std::unique_ptr<zkutil::ZooKeeperNodeCache, std::default_delete<zkutil::ZooKeeperNodeCache>>&&, std::shared_ptr<Poco::Event> const&, std::function<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>&&) @ 0x0000000012084c6d
+13. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34ce28
+14. Poco::Util::Application::run() @ 0x00000000188a7ff1
+15. DB::Keeper::run() @ 0x000000000a3488ba
+16. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+17. main @ 0x000000000a345f1d
+18. __pow_finite @ 0x0000000000029d90
+19. __remainder_finite @ 0x0000000000029e40
+20. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.27 20:27:09.585572 [ 47 ] {} <Error> RaftInstance: failed to accept a rpc connection due to error 125, Operation canceled
