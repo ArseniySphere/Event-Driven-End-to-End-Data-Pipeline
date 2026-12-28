@@ -154,6 +154,7 @@ connections = [
     }
 ]
 
+
 with create_session() as session:
     for config in connections:
         conn = session.query(Connection).filter(
@@ -172,4 +173,34 @@ with create_session() as session:
     session.commit()
 
 print("Airflow connections initialized successfully.")
+PY
 
+echo "Waiting for Airflow DAGs to be registered"
+
+DAGS_READY=0
+
+for attempt in $(seq 1 30); do
+    if dc exec -T airflow-scheduler airflow dags list \
+        --output json 2>/dev/null |
+        grep -q '"listener"' &&
+       dc exec -T airflow-scheduler airflow dags list \
+        --output json 2>/dev/null |
+        grep -q '"russia_real_estate_incremental_etl_dag"'; then
+        DAGS_READY=1
+        break
+    fi
+
+    sleep 2
+done
+
+if [[ "$DAGS_READY" -ne 1 ]]; then
+    echo "ERROR: Airflow DAGs were not registered."
+    exit 1
+fi
+
+echo "DAGs registered."
+
+dc exec -T airflow-scheduler airflow dags unpause listener
+dc exec -T airflow-scheduler airflow dags unpause russia_real_estate_incremental_etl_dag
+
+echo "Airflow DAGs enabled."

@@ -87,7 +87,6 @@ clear_data_directory() {
     local DIR="$1"
     local DESCRIPTION="$2"
 
-    # Do not proceed if the directory is outside the project.
     case "$DIR" in
         "$PROJECT_DIR"/*)
             ;;

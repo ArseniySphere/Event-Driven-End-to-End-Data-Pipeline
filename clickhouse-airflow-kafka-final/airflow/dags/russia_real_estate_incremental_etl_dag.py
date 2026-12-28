@@ -6,6 +6,8 @@ from airflow.decorators import task
 from airflow.exceptions import AirflowSkipException
 from airflow.providers.clickhousedb.hooks.clickhouse import ClickHouseHook
 from airflow.providers.common.sql.sensors.sql import SqlSensor
+from airflow.utils.trigger_rule import TriggerRule
+from airflow.utils.state import State
 
 
 CLICKHOUSE_CONN_ID = "click_test"
@@ -122,7 +124,6 @@ with DAG(
         if max_raw_time <= watermark:
             raise AirflowSkipException("No new raw rows to process.")
 
-        # DateTime64(3): use a 1 ms exclusive lower/upper boundary.
         window = {
             "inserted_at_start": format_ch_datetime(
                 watermark + timedelta(milliseconds=1)
@@ -230,20 +231,47 @@ with DAG(
     
         return summary
 
-    @task(task_id="notify")
-    def notify(summary):
-        logging.info(
-            "ETL completed: valid=%s errors=%s total=%s",
-            summary["inserted_valid_rows"],
-            summary["inserted_error_rows"],
-            summary["total_processed_rows"],
-        )
+    @task(
+        task_id="notify",
+        trigger_rule=TriggerRule.ALL_DONE,
+    )
+    def notify(**context):
+        dag_run = context["dag_run"]
+
+        task_instances = dag_run.get_task_instances()
+
+        failed_tasks = [
+            ti.task_id
+            for ti in task_instances
+            if ti.task_id != "notify"
+            and ti.state in (State.FAILED, State.UPSTREAM_FAILED)
+        ]
+
+        if failed_tasks:
+            error_message = (
+                "ETL PIPELINE FAILED!\n"
+                f"DAG: {dag_run.dag_id}\n"
+                f"Run ID: {dag_run.run_id}\n"
+                f"Failed tasks: {', '.join(failed_tasks)}"
+            )
+
+            logging.error(error_message)
+
+        else:
+            summary = context["ti"].xcom_pull(
+                task_ids="check_results"
+            )
+
+            logging.info(
+                "ETL completed successfully: %s",
+                summary,
+            )
 
     window = get_incremental_window()
     valid_rows = load_valid_data(window)
     error_rows = load_error_data(window)
     summary = check_results(valid_rows, error_rows, window)
-    notification = notify(summary)
+    notification = notify()
 
     wait_for_new_raw_data >> window
     [valid_rows, error_rows] >> summary

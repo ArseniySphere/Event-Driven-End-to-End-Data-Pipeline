@@ -5325,3 +5325,410 @@ Poco::Exception. Code: 1000, e.code() = 111, Connection refused (version 24.8.14
 2026.12.27 23:27:05.445648 [ 552 ] {} <Error> StorageKafka (russia_real_estate_queue): [client.id:ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue] [rdk:ERROR] [thrd:app]: ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue#consumer-1: kafka:9092/1: Connect to ipv4#172.24.0.3:9092 failed: Connection refused (after 0ms in state CONNECT, 1 identical error(s) suppressed)
 2026.12.27 23:27:05.487806 [ 769 ] {} <Error> StorageKafka (russia_real_estate_queue): [client.id:ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue] [rdk:FAIL] [thrd:GroupCoordinator]: GroupCoordinator: kafka:9092: Connect to ipv4#172.24.0.3:9092 failed: Connection refused (after 0ms in state CONNECT, 1 identical error(s) suppressed)
 2026.12.27 23:27:05.487869 [ 552 ] {} <Error> StorageKafka (russia_real_estate_queue): [client.id:ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue] [rdk:ERROR] [thrd:app]: ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue#consumer-1: GroupCoordinator: kafka:9092: Connect to ipv4#172.24.0.3:9092 failed: Connection refused (after 0ms in state CONNECT, 1 identical error(s) suppressed)
+2026.12.28 12:59:19.138495 [ 1 ] {} <Warning> Context: Delay accounting is not enabled, OSIOWaitMicroseconds will not be gathered. You can enable it using `echo 1 > /proc/sys/kernel/task_delayacct` or by using sysctl.
+2026.12.28 12:59:21.731161 [ 1 ] {} <Warning> Application: Listen [::]:9009 failed: Poco::Exception. Code: 1000, e.code() = 0, DNS error: EAI: Address family for hostname not supported (version 24.8.14.39 (official build)). If it is an IPv6 or IPv4 address and your host has disabled IPv6 or IPv4, then consider to specify not disabled IPv4 or IPv6 address to listen in <listen_host> element of configuration file. Example for disabled IPv6: <listen_host>0.0.0.0</listen_host> . Example for disabled IPv4: <listen_host>::</listen_host>
+2026.12.28 12:59:21.776676 [ 1 ] {} <Warning> Access(local_directory): File /var/lib/clickhouse/access/users.list doesn't exist
+2026.12.28 12:59:21.776716 [ 1 ] {} <Warning> Access(local_directory): Recovering lists in directory /var/lib/clickhouse/access/
+2026.12.28 12:59:22.014138 [ 1 ] {} <Warning> Application: Listen [::]:8123 failed: Poco::Exception. Code: 1000, e.code() = 0, DNS error: EAI: Address family for hostname not supported (version 24.8.14.39 (official build)). If it is an IPv6 or IPv4 address and your host has disabled IPv6 or IPv4, then consider to specify not disabled IPv4 or IPv6 address to listen in <listen_host> element of configuration file. Example for disabled IPv6: <listen_host>0.0.0.0</listen_host> . Example for disabled IPv4: <listen_host>::</listen_host>
+2026.12.28 12:59:22.014335 [ 1 ] {} <Warning> Application: Listen [::]:9000 failed: Poco::Exception. Code: 1000, e.code() = 0, DNS error: EAI: Address family for hostname not supported (version 24.8.14.39 (official build)). If it is an IPv6 or IPv4 address and your host has disabled IPv6 or IPv4, then consider to specify not disabled IPv4 or IPv6 address to listen in <listen_host> element of configuration file. Example for disabled IPv6: <listen_host>0.0.0.0</listen_host> . Example for disabled IPv4: <listen_host>::</listen_host>
+2026.12.28 12:59:22.014481 [ 1 ] {} <Warning> Application: Listen [::]:9004 failed: Poco::Exception. Code: 1000, e.code() = 0, DNS error: EAI: Address family for hostname not supported (version 24.8.14.39 (official build)). If it is an IPv6 or IPv4 address and your host has disabled IPv6 or IPv4, then consider to specify not disabled IPv4 or IPv6 address to listen in <listen_host> element of configuration file. Example for disabled IPv6: <listen_host>0.0.0.0</listen_host> . Example for disabled IPv4: <listen_host>::</listen_host>
+2026.12.28 12:59:22.014574 [ 1 ] {} <Warning> Application: Listen [::]:9005 failed: Poco::Exception. Code: 1000, e.code() = 0, DNS error: EAI: Address family for hostname not supported (version 24.8.14.39 (official build)). If it is an IPv6 or IPv4 address and your host has disabled IPv6 or IPv4, then consider to specify not disabled IPv4 or IPv6 address to listen in <listen_host> element of configuration file. Example for disabled IPv6: <listen_host>0.0.0.0</listen_host> . Example for disabled IPv4: <listen_host>::</listen_host>
+2026.12.28 13:01:00.749842 [ 615 ] {} <Warning> StorageKafka (russia_real_estate_queue): sasl.kerberos.kinit.cmd configuration parameter is ignored.
+2026.12.28 13:03:20.903932 [ 624 ] {} <Error> StorageKafka (russia_real_estate_queue): [client.id:ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue] [rdk:ERROR] [thrd:app]: ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue#consumer-1: GroupCoordinator: kafka:9092: Disconnected (after 138452ms in state UP)
+2026.12.28 13:03:20.905198 [ 624 ] {} <Error> StorageKafka (russia_real_estate_queue): [client.id:ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue] [rdk:ERROR] [thrd:app]: ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue#consumer-1: GroupCoordinator: kafka:9092: Disconnected (after 0ms in state APIVERSION_QUERY, 1 identical error(s) suppressed)
+2026.12.28 13:03:20.906812 [ 772 ] {} <Warning> StorageKafka (russia_real_estate_queue): [client.id:ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue] [rdk:FAIL] [thrd:kafka:9092/bootstrap]: kafka:9092/1: Disconnected (after 140145ms in state UP)
+2026.12.28 13:03:20.906849 [ 772 ] {} <Error> StorageKafka (russia_real_estate_queue): [client.id:ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue] [rdk:ERROR] [thrd:kafka:9092/bootstrap]: 2/2 brokers are down
+2026.12.28 13:03:20.907384 [ 624 ] {} <Error> StorageKafka (russia_real_estate_queue): [client.id:ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue] [rdk:ERROR] [thrd:app]: ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue#consumer-1: kafka:9092/1: Disconnected (after 140145ms in state UP)
+2026.12.28 13:03:20.908360 [ 772 ] {} <Error> StorageKafka (russia_real_estate_queue): [client.id:ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue] [rdk:FAIL] [thrd:kafka:9092/bootstrap]: kafka:9092/1: Connect to ipv4#172.24.0.5:9092 failed: Connection refused (after 1ms in state CONNECT)
+2026.12.28 13:03:20.908712 [ 624 ] {} <Error> StorageKafka (russia_real_estate_queue): [client.id:ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue] [rdk:ERROR] [thrd:app]: ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue#consumer-1: kafka:9092/1: Connect to ipv4#172.24.0.5:9092 failed: Connection refused (after 1ms in state CONNECT)
+2026.12.28 13:03:21.038744 [ 772 ] {} <Error> StorageKafka (russia_real_estate_queue): [client.id:ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue] [rdk:FAIL] [thrd:kafka:9092/bootstrap]: kafka:9092/1: Connect to ipv4#172.24.0.5:9092 failed: Connection refused (after 1ms in state CONNECT, 1 identical error(s) suppressed)
+2026.12.28 13:03:21.040039 [ 624 ] {} <Error> StorageKafka (russia_real_estate_queue): [client.id:ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue] [rdk:ERROR] [thrd:app]: ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue#consumer-1: kafka:9092/1: Connect to ipv4#172.24.0.5:9092 failed: Connection refused (after 1ms in state CONNECT, 1 identical error(s) suppressed)
+2026.12.28 13:03:21.053914 [ 624 ] {} <Error> StorageKafka (russia_real_estate_queue): Consumer error: Local: Broker transport failure
+2026.12.28 13:03:21.072407 [ 624 ] {} <Error> StorageKafka (russia_real_estate_queue): There were 1 messages with an error
+2026.12.28 13:03:21.072443 [ 624 ] {} <Error> StorageKafka (russia_real_estate_queue): Only errors left
+2026.12.28 13:03:21.084251 [ 769 ] {} <Error> StorageKafka (russia_real_estate_queue): [client.id:ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue] [rdk:FAIL] [thrd:GroupCoordinator]: GroupCoordinator: kafka:9092: Connect to ipv4#172.24.0.5:9092 failed: Connection refused (after 1ms in state CONNECT)
+2026.12.28 13:03:21.577052 [ 626 ] {} <Error> StorageKafka (russia_real_estate_queue): [client.id:ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue] [rdk:ERROR] [thrd:app]: ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue#consumer-1: GroupCoordinator: kafka:9092: Connect to ipv4#172.24.0.5:9092 failed: Connection refused (after 1ms in state CONNECT)
+2026.12.28 13:04:07.781637 [ 1 ] {} <Warning> Context: Delay accounting is not enabled, OSIOWaitMicroseconds will not be gathered. You can enable it using `echo 1 > /proc/sys/kernel/task_delayacct` or by using sysctl.
+2026.12.28 13:04:08.191285 [ 1 ] {} <Warning> Application: Listen [::]:9009 failed: Poco::Exception. Code: 1000, e.code() = 0, DNS error: EAI: Address family for hostname not supported (version 24.8.14.39 (official build)). If it is an IPv6 or IPv4 address and your host has disabled IPv6 or IPv4, then consider to specify not disabled IPv4 or IPv6 address to listen in <listen_host> element of configuration file. Example for disabled IPv6: <listen_host>0.0.0.0</listen_host> . Example for disabled IPv4: <listen_host>::</listen_host>
+2026.12.28 13:04:08.198638 [ 1 ] {} <Warning> Access(local_directory): File /var/lib/clickhouse/access/users.list doesn't exist
+2026.12.28 13:04:08.198649 [ 1 ] {} <Warning> Access(local_directory): Recovering lists in directory /var/lib/clickhouse/access/
+2026.12.28 13:04:08.290740 [ 1 ] {} <Warning> Application: Listen [::]:8123 failed: Poco::Exception. Code: 1000, e.code() = 0, DNS error: EAI: Address family for hostname not supported (version 24.8.14.39 (official build)). If it is an IPv6 or IPv4 address and your host has disabled IPv6 or IPv4, then consider to specify not disabled IPv4 or IPv6 address to listen in <listen_host> element of configuration file. Example for disabled IPv6: <listen_host>0.0.0.0</listen_host> . Example for disabled IPv4: <listen_host>::</listen_host>
+2026.12.28 13:04:08.290847 [ 1 ] {} <Warning> Application: Listen [::]:9000 failed: Poco::Exception. Code: 1000, e.code() = 0, DNS error: EAI: Address family for hostname not supported (version 24.8.14.39 (official build)). If it is an IPv6 or IPv4 address and your host has disabled IPv6 or IPv4, then consider to specify not disabled IPv4 or IPv6 address to listen in <listen_host> element of configuration file. Example for disabled IPv6: <listen_host>0.0.0.0</listen_host> . Example for disabled IPv4: <listen_host>::</listen_host>
+2026.12.28 13:04:08.290952 [ 1 ] {} <Warning> Application: Listen [::]:9004 failed: Poco::Exception. Code: 1000, e.code() = 0, DNS error: EAI: Address family for hostname not supported (version 24.8.14.39 (official build)). If it is an IPv6 or IPv4 address and your host has disabled IPv6 or IPv4, then consider to specify not disabled IPv4 or IPv6 address to listen in <listen_host> element of configuration file. Example for disabled IPv6: <listen_host>0.0.0.0</listen_host> . Example for disabled IPv4: <listen_host>::</listen_host>
+2026.12.28 13:04:08.291037 [ 1 ] {} <Warning> Application: Listen [::]:9005 failed: Poco::Exception. Code: 1000, e.code() = 0, DNS error: EAI: Address family for hostname not supported (version 24.8.14.39 (official build)). If it is an IPv6 or IPv4 address and your host has disabled IPv6 or IPv4, then consider to specify not disabled IPv4 or IPv6 address to listen in <listen_host> element of configuration file. Example for disabled IPv6: <listen_host>0.0.0.0</listen_host> . Example for disabled IPv4: <listen_host>::</listen_host>
+2026.12.28 13:06:04.990835 [ 600 ] {} <Warning> StorageKafka (russia_real_estate_queue): sasl.kerberos.kinit.cmd configuration parameter is ignored.
+2026.12.28 13:11:26.873203 [ 79 ] {d9542ee0-2f6b-485b-a6cb-1ec334dcdc92} <Error> executeQuery: Code: 62. DB::Exception: Syntax error: failed at position 72 ('Client'): Client as DEFAULT_VALUE, Application name as DESCRIPTION union all select CustomHttpHeaders as NAME, toInt32(0) as MAX_LEN,  as DEFAULT_VALUE, Custom HTTP heade. Expected one of: token, Comma, FROM, PREWHERE, WHERE, GROUP BY, WITH, HAVING, WINDOW, QUALIFY, ORDER BY, LIMIT, OFFSET, FETCH, SETTINGS, UNION, EXCEPT, INTERSECT, INTO OUTFILE, FORMAT, end of query. (SYNTAX_ERROR) (version 24.8.14.39 (official build)) (from 10.0.2.2:55679) (in query: select ApplicationName as NAME, toInt32(0) as MAX_LEN, ClickHouse Java Client as DEFAULT_VALUE, Application name as DESCRIPTION union all select CustomHttpHeaders as NAME, toInt32(0) as MAX_LEN, as DEFAULT_VALUE, Custom HTTP headers as DESCRIPTION union all select CustomHttpParameters as NAME, toInt32(0) as MAX_LEN, as DEFAULT_VALUE, Customer HTTP query parameters as DESCRIPTION), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x000000000d17d45b
+1. DB::Exception::createDeprecated(String const&, int, bool) @ 0x000000000d1e1ecd
+2. DB::parseQueryAndMovePosition(DB::IParser&, char const*&, char const*, String const&, bool, unsigned long, unsigned long, unsigned long) @ 0x0000000012e64692
+3. DB::executeQueryImpl(char const*, char const*, std::shared_ptr<DB::Context>, DB::QueryFlags, DB::QueryProcessingStage::Enum, DB::ReadBuffer*) @ 0x00000000113baad9
+4. DB::executeQuery(DB::ReadBuffer&, DB::WriteBuffer&, bool, std::shared_ptr<DB::Context>, std::function<void (DB::QueryResultDetails const&)>, DB::QueryFlags, std::optional<DB::FormatSettings> const&, std::function<void (DB::IOutputFormat&, String const&, std::shared_ptr<DB::Context const> const&, std::optional<DB::FormatSettings> const&)>) @ 0x00000000113c2ce4
+5. DB::HTTPHandler::processQuery(DB::HTTPServerRequest&, DB::HTMLForm&, DB::HTTPServerResponse&, DB::HTTPHandler::Output&, std::optional<DB::CurrentThread::QueryScope>&, StrongTypedef<unsigned long, ProfileEvents::EventTag> const&) @ 0x00000000124c3956
+6. DB::HTTPHandler::handleRequest(DB::HTTPServerRequest&, DB::HTTPServerResponse&, StrongTypedef<unsigned long, ProfileEvents::EventTag> const&) @ 0x00000000124c78b9
+7. DB::HTTPServerConnection::run() @ 0x000000001256682a
+8. Poco::Net::TCPServerConnection::start() @ 0x000000001533c547
+9. Poco::Net::TCPServerDispatcher::run() @ 0x000000001533c9d9
+10. Poco::PooledThread::run() @ 0x0000000015309981
+11. Poco::ThreadImpl::runnableEntry(void*) @ 0x0000000015307f3d
+12. ? @ 0x00007abbc19d2609
+13. ? @ 0x00007abbc18f7353
+
+2026.12.28 13:11:26.873471 [ 79 ] {d9542ee0-2f6b-485b-a6cb-1ec334dcdc92} <Error> DynamicQueryHandler: Code: 62. DB::Exception: Syntax error: failed at position 72 ('Client'): Client as DEFAULT_VALUE, Application name as DESCRIPTION union all select CustomHttpHeaders as NAME, toInt32(0) as MAX_LEN,  as DEFAULT_VALUE, Custom HTTP heade. Expected one of: token, Comma, FROM, PREWHERE, WHERE, GROUP BY, WITH, HAVING, WINDOW, QUALIFY, ORDER BY, LIMIT, OFFSET, FETCH, SETTINGS, UNION, EXCEPT, INTERSECT, INTO OUTFILE, FORMAT, end of query. (SYNTAX_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x000000000d17d45b
+1. DB::Exception::createDeprecated(String const&, int, bool) @ 0x000000000d1e1ecd
+2. DB::parseQueryAndMovePosition(DB::IParser&, char const*&, char const*, String const&, bool, unsigned long, unsigned long, unsigned long) @ 0x0000000012e64692
+3. DB::executeQueryImpl(char const*, char const*, std::shared_ptr<DB::Context>, DB::QueryFlags, DB::QueryProcessingStage::Enum, DB::ReadBuffer*) @ 0x00000000113baad9
+4. DB::executeQuery(DB::ReadBuffer&, DB::WriteBuffer&, bool, std::shared_ptr<DB::Context>, std::function<void (DB::QueryResultDetails const&)>, DB::QueryFlags, std::optional<DB::FormatSettings> const&, std::function<void (DB::IOutputFormat&, String const&, std::shared_ptr<DB::Context const> const&, std::optional<DB::FormatSettings> const&)>) @ 0x00000000113c2ce4
+5. DB::HTTPHandler::processQuery(DB::HTTPServerRequest&, DB::HTMLForm&, DB::HTTPServerResponse&, DB::HTTPHandler::Output&, std::optional<DB::CurrentThread::QueryScope>&, StrongTypedef<unsigned long, ProfileEvents::EventTag> const&) @ 0x00000000124c3956
+6. DB::HTTPHandler::handleRequest(DB::HTTPServerRequest&, DB::HTTPServerResponse&, StrongTypedef<unsigned long, ProfileEvents::EventTag> const&) @ 0x00000000124c78b9
+7. DB::HTTPServerConnection::run() @ 0x000000001256682a
+8. Poco::Net::TCPServerConnection::start() @ 0x000000001533c547
+9. Poco::Net::TCPServerDispatcher::run() @ 0x000000001533c9d9
+10. Poco::PooledThread::run() @ 0x0000000015309981
+11. Poco::ThreadImpl::runnableEntry(void*) @ 0x0000000015307f3d
+12. ? @ 0x00007abbc19d2609
+13. ? @ 0x00007abbc18f7353
+ (version 24.8.14.39 (official build))
+2026.12.28 13:11:36.779932 [ 79 ] {43acea99-c970-4b43-b74d-5e6df59d7416} <Error> executeQuery: Code: 410. DB::Exception: clickhouse-jdbc-bridge is not running. Please, start it manually. (EXTERNAL_SERVER_IS_NOT_RESPONDING) (version 24.8.14.39 (official build)) (from 10.0.2.2:55679) (in query: select concat('jdbc(''', name, ''')') as TABLE_SCHEM, null as TABLE_CATALOG from jdbc('', 'SHOW DATASOURCES') where TABLE_SCHEM like '%' order by name), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x000000000d17d45b
+1. DB::Exception::Exception(PreformattedMessage&&, int) @ 0x0000000007db1dec
+2. DB::Exception::Exception<String>(int, FormatStringHelperImpl<std::type_identity<String>::type>, String&&) @ 0x0000000007db192b
+3. DB::IBridgeHelper::startBridgeCommand() @ 0x00000000124810ae
+4. DB::IBridgeHelper::startBridgeSync() @ 0x000000001247dfed
+5. DB::(anonymous namespace)::ITableFunctionXDBC::startBridgeIfNot(std::shared_ptr<DB::Context const>) const @ 0x000000000fb38cd5
+6. DB::(anonymous namespace)::ITableFunctionXDBC::executeImpl(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const>, String const&, DB::ColumnsDescription, bool) const @ 0x000000000fb3839f
+7. DB::ITableFunction::execute(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const>, String const&, DB::ColumnsDescription, bool, bool) const @ 0x000000000fdefbb6
+8. DB::Context::executeTableFunction(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::ITableFunction> const&) @ 0x0000000010b62c5f
+9. DB::QueryAnalyzer::resolveTableFunction(std::shared_ptr<DB::IQueryTreeNode>&, DB::IdentifierResolveScope&, DB::QueryExpressionsAliasVisitor&, bool) @ 0x0000000010aaa3e9
+10. DB::QueryAnalyzer::resolveQueryJoinTreeNode(std::shared_ptr<DB::IQueryTreeNode>&, DB::IdentifierResolveScope&, DB::QueryExpressionsAliasVisitor&) @ 0x0000000010ad629c
+11. DB::QueryAnalyzer::resolveQuery(std::shared_ptr<DB::IQueryTreeNode> const&, DB::IdentifierResolveScope&) @ 0x0000000010a9a05f
+12. DB::QueryAnalyzer::resolve(std::shared_ptr<DB::IQueryTreeNode>&, std::shared_ptr<DB::IQueryTreeNode> const&, std::shared_ptr<DB::Context const>) @ 0x0000000010a9840c
+13. DB::QueryAnalysisPass::run(std::shared_ptr<DB::IQueryTreeNode>&, std::shared_ptr<DB::Context const>) @ 0x0000000010a97ce0
+14. DB::QueryTreePassManager::run(std::shared_ptr<DB::IQueryTreeNode>) @ 0x0000000010fa2eb6
+15. DB::(anonymous namespace)::buildQueryTreeAndRunPasses(std::shared_ptr<DB::IAST> const&, DB::SelectQueryOptions const&, std::shared_ptr<DB::Context const> const&, std::shared_ptr<DB::IStorage> const&) (.llvm.5846909550072536389) @ 0x000000001107091d
+16. DB::InterpreterSelectQueryAnalyzer::InterpreterSelectQueryAnalyzer(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const> const&, DB::SelectQueryOptions const&, std::vector<String, std::allocator<String>> const&) @ 0x000000001106e8fc
+17. std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> std::__function::__policy_invoker<std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> (DB::InterpreterFactory::Arguments const&)>::__call_impl<std::__function::__default_alloc_func<DB::registerInterpreterSelectQueryAnalyzer(DB::InterpreterFactory&)::$_0, std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> (DB::InterpreterFactory::Arguments const&)>>(std::__function::__policy_storage const*, DB::InterpreterFactory::Arguments const&) (.llvm.5846909550072536389) @ 0x00000000110725e2
+18. DB::InterpreterFactory::get(std::shared_ptr<DB::IAST>&, std::shared_ptr<DB::Context>, DB::SelectQueryOptions const&) @ 0x000000001100442c
+19. DB::executeQueryImpl(char const*, char const*, std::shared_ptr<DB::Context>, DB::QueryFlags, DB::QueryProcessingStage::Enum, DB::ReadBuffer*) @ 0x00000000113bd361
+20. DB::executeQuery(DB::ReadBuffer&, DB::WriteBuffer&, bool, std::shared_ptr<DB::Context>, std::function<void (DB::QueryResultDetails const&)>, DB::QueryFlags, std::optional<DB::FormatSettings> const&, std::function<void (DB::IOutputFormat&, String const&, std::shared_ptr<DB::Context const> const&, std::optional<DB::FormatSettings> const&)>) @ 0x00000000113c2ce4
+21. DB::HTTPHandler::processQuery(DB::HTTPServerRequest&, DB::HTMLForm&, DB::HTTPServerResponse&, DB::HTTPHandler::Output&, std::optional<DB::CurrentThread::QueryScope>&, StrongTypedef<unsigned long, ProfileEvents::EventTag> const&) @ 0x00000000124c3956
+22. DB::HTTPHandler::handleRequest(DB::HTTPServerRequest&, DB::HTTPServerResponse&, StrongTypedef<unsigned long, ProfileEvents::EventTag> const&) @ 0x00000000124c78b9
+23. DB::HTTPServerConnection::run() @ 0x000000001256682a
+24. Poco::Net::TCPServerConnection::start() @ 0x000000001533c547
+25. Poco::Net::TCPServerDispatcher::run() @ 0x000000001533c9d9
+26. Poco::PooledThread::run() @ 0x0000000015309981
+27. Poco::ThreadImpl::runnableEntry(void*) @ 0x0000000015307f3d
+28. ? @ 0x00007abbc19d2609
+29. ? @ 0x00007abbc18f7353
+
+2026.12.28 13:11:36.780284 [ 79 ] {43acea99-c970-4b43-b74d-5e6df59d7416} <Error> DynamicQueryHandler: Code: 410. DB::Exception: clickhouse-jdbc-bridge is not running. Please, start it manually. (EXTERNAL_SERVER_IS_NOT_RESPONDING), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x000000000d17d45b
+1. DB::Exception::Exception(PreformattedMessage&&, int) @ 0x0000000007db1dec
+2. DB::Exception::Exception<String>(int, FormatStringHelperImpl<std::type_identity<String>::type>, String&&) @ 0x0000000007db192b
+3. DB::IBridgeHelper::startBridgeCommand() @ 0x00000000124810ae
+4. DB::IBridgeHelper::startBridgeSync() @ 0x000000001247dfed
+5. DB::(anonymous namespace)::ITableFunctionXDBC::startBridgeIfNot(std::shared_ptr<DB::Context const>) const @ 0x000000000fb38cd5
+6. DB::(anonymous namespace)::ITableFunctionXDBC::executeImpl(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const>, String const&, DB::ColumnsDescription, bool) const @ 0x000000000fb3839f
+7. DB::ITableFunction::execute(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const>, String const&, DB::ColumnsDescription, bool, bool) const @ 0x000000000fdefbb6
+8. DB::Context::executeTableFunction(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::ITableFunction> const&) @ 0x0000000010b62c5f
+9. DB::QueryAnalyzer::resolveTableFunction(std::shared_ptr<DB::IQueryTreeNode>&, DB::IdentifierResolveScope&, DB::QueryExpressionsAliasVisitor&, bool) @ 0x0000000010aaa3e9
+10. DB::QueryAnalyzer::resolveQueryJoinTreeNode(std::shared_ptr<DB::IQueryTreeNode>&, DB::IdentifierResolveScope&, DB::QueryExpressionsAliasVisitor&) @ 0x0000000010ad629c
+11. DB::QueryAnalyzer::resolveQuery(std::shared_ptr<DB::IQueryTreeNode> const&, DB::IdentifierResolveScope&) @ 0x0000000010a9a05f
+12. DB::QueryAnalyzer::resolve(std::shared_ptr<DB::IQueryTreeNode>&, std::shared_ptr<DB::IQueryTreeNode> const&, std::shared_ptr<DB::Context const>) @ 0x0000000010a9840c
+13. DB::QueryAnalysisPass::run(std::shared_ptr<DB::IQueryTreeNode>&, std::shared_ptr<DB::Context const>) @ 0x0000000010a97ce0
+14. DB::QueryTreePassManager::run(std::shared_ptr<DB::IQueryTreeNode>) @ 0x0000000010fa2eb6
+15. DB::(anonymous namespace)::buildQueryTreeAndRunPasses(std::shared_ptr<DB::IAST> const&, DB::SelectQueryOptions const&, std::shared_ptr<DB::Context const> const&, std::shared_ptr<DB::IStorage> const&) (.llvm.5846909550072536389) @ 0x000000001107091d
+16. DB::InterpreterSelectQueryAnalyzer::InterpreterSelectQueryAnalyzer(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const> const&, DB::SelectQueryOptions const&, std::vector<String, std::allocator<String>> const&) @ 0x000000001106e8fc
+17. std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> std::__function::__policy_invoker<std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> (DB::InterpreterFactory::Arguments const&)>::__call_impl<std::__function::__default_alloc_func<DB::registerInterpreterSelectQueryAnalyzer(DB::InterpreterFactory&)::$_0, std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> (DB::InterpreterFactory::Arguments const&)>>(std::__function::__policy_storage const*, DB::InterpreterFactory::Arguments const&) (.llvm.5846909550072536389) @ 0x00000000110725e2
+18. DB::InterpreterFactory::get(std::shared_ptr<DB::IAST>&, std::shared_ptr<DB::Context>, DB::SelectQueryOptions const&) @ 0x000000001100442c
+19. DB::executeQueryImpl(char const*, char const*, std::shared_ptr<DB::Context>, DB::QueryFlags, DB::QueryProcessingStage::Enum, DB::ReadBuffer*) @ 0x00000000113bd361
+20. DB::executeQuery(DB::ReadBuffer&, DB::WriteBuffer&, bool, std::shared_ptr<DB::Context>, std::function<void (DB::QueryResultDetails const&)>, DB::QueryFlags, std::optional<DB::FormatSettings> const&, std::function<void (DB::IOutputFormat&, String const&, std::shared_ptr<DB::Context const> const&, std::optional<DB::FormatSettings> const&)>) @ 0x00000000113c2ce4
+21. DB::HTTPHandler::processQuery(DB::HTTPServerRequest&, DB::HTMLForm&, DB::HTTPServerResponse&, DB::HTTPHandler::Output&, std::optional<DB::CurrentThread::QueryScope>&, StrongTypedef<unsigned long, ProfileEvents::EventTag> const&) @ 0x00000000124c3956
+22. DB::HTTPHandler::handleRequest(DB::HTTPServerRequest&, DB::HTTPServerResponse&, StrongTypedef<unsigned long, ProfileEvents::EventTag> const&) @ 0x00000000124c78b9
+23. DB::HTTPServerConnection::run() @ 0x000000001256682a
+24. Poco::Net::TCPServerConnection::start() @ 0x000000001533c547
+25. Poco::Net::TCPServerDispatcher::run() @ 0x000000001533c9d9
+26. Poco::PooledThread::run() @ 0x0000000015309981
+27. Poco::ThreadImpl::runnableEntry(void*) @ 0x0000000015307f3d
+28. ? @ 0x00007abbc19d2609
+29. ? @ 0x00007abbc18f7353
+ (version 24.8.14.39 (official build))
+2026.12.28 13:11:46.544670 [ 79 ] {caa2113f-0db2-4a32-8306-f345790b2bdc} <Error> executeQuery: Code: 410. DB::Exception: clickhouse-jdbc-bridge is not running. Please, start it manually. (EXTERNAL_SERVER_IS_NOT_RESPONDING) (version 24.8.14.39 (official build)) (from 10.0.2.2:55679) (in query: select concat('jdbc(''', name, ''')') as TABLE_SCHEM, null as TABLE_CATALOG from jdbc('', 'SHOW DATASOURCES') where TABLE_SCHEM like '%' order by name), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x000000000d17d45b
+1. DB::Exception::Exception(PreformattedMessage&&, int) @ 0x0000000007db1dec
+2. DB::Exception::Exception<String>(int, FormatStringHelperImpl<std::type_identity<String>::type>, String&&) @ 0x0000000007db192b
+3. DB::IBridgeHelper::startBridgeCommand() @ 0x00000000124810ae
+4. DB::IBridgeHelper::startBridgeSync() @ 0x000000001247dfed
+5. DB::(anonymous namespace)::ITableFunctionXDBC::startBridgeIfNot(std::shared_ptr<DB::Context const>) const @ 0x000000000fb38cd5
+6. DB::(anonymous namespace)::ITableFunctionXDBC::executeImpl(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const>, String const&, DB::ColumnsDescription, bool) const @ 0x000000000fb3839f
+7. DB::ITableFunction::execute(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const>, String const&, DB::ColumnsDescription, bool, bool) const @ 0x000000000fdefbb6
+8. DB::Context::executeTableFunction(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::ITableFunction> const&) @ 0x0000000010b62c5f
+9. DB::QueryAnalyzer::resolveTableFunction(std::shared_ptr<DB::IQueryTreeNode>&, DB::IdentifierResolveScope&, DB::QueryExpressionsAliasVisitor&, bool) @ 0x0000000010aaa3e9
+10. DB::QueryAnalyzer::resolveQueryJoinTreeNode(std::shared_ptr<DB::IQueryTreeNode>&, DB::IdentifierResolveScope&, DB::QueryExpressionsAliasVisitor&) @ 0x0000000010ad629c
+11. DB::QueryAnalyzer::resolveQuery(std::shared_ptr<DB::IQueryTreeNode> const&, DB::IdentifierResolveScope&) @ 0x0000000010a9a05f
+12. DB::QueryAnalyzer::resolve(std::shared_ptr<DB::IQueryTreeNode>&, std::shared_ptr<DB::IQueryTreeNode> const&, std::shared_ptr<DB::Context const>) @ 0x0000000010a9840c
+13. DB::QueryAnalysisPass::run(std::shared_ptr<DB::IQueryTreeNode>&, std::shared_ptr<DB::Context const>) @ 0x0000000010a97ce0
+14. DB::QueryTreePassManager::run(std::shared_ptr<DB::IQueryTreeNode>) @ 0x0000000010fa2eb6
+15. DB::(anonymous namespace)::buildQueryTreeAndRunPasses(std::shared_ptr<DB::IAST> const&, DB::SelectQueryOptions const&, std::shared_ptr<DB::Context const> const&, std::shared_ptr<DB::IStorage> const&) (.llvm.5846909550072536389) @ 0x000000001107091d
+16. DB::InterpreterSelectQueryAnalyzer::InterpreterSelectQueryAnalyzer(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const> const&, DB::SelectQueryOptions const&, std::vector<String, std::allocator<String>> const&) @ 0x000000001106e8fc
+17. std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> std::__function::__policy_invoker<std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> (DB::InterpreterFactory::Arguments const&)>::__call_impl<std::__function::__default_alloc_func<DB::registerInterpreterSelectQueryAnalyzer(DB::InterpreterFactory&)::$_0, std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> (DB::InterpreterFactory::Arguments const&)>>(std::__function::__policy_storage const*, DB::InterpreterFactory::Arguments const&) (.llvm.5846909550072536389) @ 0x00000000110725e2
+18. DB::InterpreterFactory::get(std::shared_ptr<DB::IAST>&, std::shared_ptr<DB::Context>, DB::SelectQueryOptions const&) @ 0x000000001100442c
+19. DB::executeQueryImpl(char const*, char const*, std::shared_ptr<DB::Context>, DB::QueryFlags, DB::QueryProcessingStage::Enum, DB::ReadBuffer*) @ 0x00000000113bd361
+20. DB::executeQuery(DB::ReadBuffer&, DB::WriteBuffer&, bool, std::shared_ptr<DB::Context>, std::function<void (DB::QueryResultDetails const&)>, DB::QueryFlags, std::optional<DB::FormatSettings> const&, std::function<void (DB::IOutputFormat&, String const&, std::shared_ptr<DB::Context const> const&, std::optional<DB::FormatSettings> const&)>) @ 0x00000000113c2ce4
+21. DB::HTTPHandler::processQuery(DB::HTTPServerRequest&, DB::HTMLForm&, DB::HTTPServerResponse&, DB::HTTPHandler::Output&, std::optional<DB::CurrentThread::QueryScope>&, StrongTypedef<unsigned long, ProfileEvents::EventTag> const&) @ 0x00000000124c3956
+22. DB::HTTPHandler::handleRequest(DB::HTTPServerRequest&, DB::HTTPServerResponse&, StrongTypedef<unsigned long, ProfileEvents::EventTag> const&) @ 0x00000000124c78b9
+23. DB::HTTPServerConnection::run() @ 0x000000001256682a
+24. Poco::Net::TCPServerConnection::start() @ 0x000000001533c547
+25. Poco::Net::TCPServerDispatcher::run() @ 0x000000001533c9d9
+26. Poco::PooledThread::run() @ 0x0000000015309981
+27. Poco::ThreadImpl::runnableEntry(void*) @ 0x0000000015307f3d
+28. ? @ 0x00007abbc19d2609
+29. ? @ 0x00007abbc18f7353
+
+2026.12.28 13:11:46.544880 [ 79 ] {caa2113f-0db2-4a32-8306-f345790b2bdc} <Error> DynamicQueryHandler: Code: 410. DB::Exception: clickhouse-jdbc-bridge is not running. Please, start it manually. (EXTERNAL_SERVER_IS_NOT_RESPONDING), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x000000000d17d45b
+1. DB::Exception::Exception(PreformattedMessage&&, int) @ 0x0000000007db1dec
+2. DB::Exception::Exception<String>(int, FormatStringHelperImpl<std::type_identity<String>::type>, String&&) @ 0x0000000007db192b
+3. DB::IBridgeHelper::startBridgeCommand() @ 0x00000000124810ae
+4. DB::IBridgeHelper::startBridgeSync() @ 0x000000001247dfed
+5. DB::(anonymous namespace)::ITableFunctionXDBC::startBridgeIfNot(std::shared_ptr<DB::Context const>) const @ 0x000000000fb38cd5
+6. DB::(anonymous namespace)::ITableFunctionXDBC::executeImpl(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const>, String const&, DB::ColumnsDescription, bool) const @ 0x000000000fb3839f
+7. DB::ITableFunction::execute(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const>, String const&, DB::ColumnsDescription, bool, bool) const @ 0x000000000fdefbb6
+8. DB::Context::executeTableFunction(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::ITableFunction> const&) @ 0x0000000010b62c5f
+9. DB::QueryAnalyzer::resolveTableFunction(std::shared_ptr<DB::IQueryTreeNode>&, DB::IdentifierResolveScope&, DB::QueryExpressionsAliasVisitor&, bool) @ 0x0000000010aaa3e9
+10. DB::QueryAnalyzer::resolveQueryJoinTreeNode(std::shared_ptr<DB::IQueryTreeNode>&, DB::IdentifierResolveScope&, DB::QueryExpressionsAliasVisitor&) @ 0x0000000010ad629c
+11. DB::QueryAnalyzer::resolveQuery(std::shared_ptr<DB::IQueryTreeNode> const&, DB::IdentifierResolveScope&) @ 0x0000000010a9a05f
+12. DB::QueryAnalyzer::resolve(std::shared_ptr<DB::IQueryTreeNode>&, std::shared_ptr<DB::IQueryTreeNode> const&, std::shared_ptr<DB::Context const>) @ 0x0000000010a9840c
+13. DB::QueryAnalysisPass::run(std::shared_ptr<DB::IQueryTreeNode>&, std::shared_ptr<DB::Context const>) @ 0x0000000010a97ce0
+14. DB::QueryTreePassManager::run(std::shared_ptr<DB::IQueryTreeNode>) @ 0x0000000010fa2eb6
+15. DB::(anonymous namespace)::buildQueryTreeAndRunPasses(std::shared_ptr<DB::IAST> const&, DB::SelectQueryOptions const&, std::shared_ptr<DB::Context const> const&, std::shared_ptr<DB::IStorage> const&) (.llvm.5846909550072536389) @ 0x000000001107091d
+16. DB::InterpreterSelectQueryAnalyzer::InterpreterSelectQueryAnalyzer(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const> const&, DB::SelectQueryOptions const&, std::vector<String, std::allocator<String>> const&) @ 0x000000001106e8fc
+17. std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> std::__function::__policy_invoker<std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> (DB::InterpreterFactory::Arguments const&)>::__call_impl<std::__function::__default_alloc_func<DB::registerInterpreterSelectQueryAnalyzer(DB::InterpreterFactory&)::$_0, std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> (DB::InterpreterFactory::Arguments const&)>>(std::__function::__policy_storage const*, DB::InterpreterFactory::Arguments const&) (.llvm.5846909550072536389) @ 0x00000000110725e2
+18. DB::InterpreterFactory::get(std::shared_ptr<DB::IAST>&, std::shared_ptr<DB::Context>, DB::SelectQueryOptions const&) @ 0x000000001100442c
+19. DB::executeQueryImpl(char const*, char const*, std::shared_ptr<DB::Context>, DB::QueryFlags, DB::QueryProcessingStage::Enum, DB::ReadBuffer*) @ 0x00000000113bd361
+20. DB::executeQuery(DB::ReadBuffer&, DB::WriteBuffer&, bool, std::shared_ptr<DB::Context>, std::function<void (DB::QueryResultDetails const&)>, DB::QueryFlags, std::optional<DB::FormatSettings> const&, std::function<void (DB::IOutputFormat&, String const&, std::shared_ptr<DB::Context const> const&, std::optional<DB::FormatSettings> const&)>) @ 0x00000000113c2ce4
+21. DB::HTTPHandler::processQuery(DB::HTTPServerRequest&, DB::HTMLForm&, DB::HTTPServerResponse&, DB::HTTPHandler::Output&, std::optional<DB::CurrentThread::QueryScope>&, StrongTypedef<unsigned long, ProfileEvents::EventTag> const&) @ 0x00000000124c3956
+22. DB::HTTPHandler::handleRequest(DB::HTTPServerRequest&, DB::HTTPServerResponse&, StrongTypedef<unsigned long, ProfileEvents::EventTag> const&) @ 0x00000000124c78b9
+23. DB::HTTPServerConnection::run() @ 0x000000001256682a
+24. Poco::Net::TCPServerConnection::start() @ 0x000000001533c547
+25. Poco::Net::TCPServerDispatcher::run() @ 0x000000001533c9d9
+26. Poco::PooledThread::run() @ 0x0000000015309981
+27. Poco::ThreadImpl::runnableEntry(void*) @ 0x0000000015307f3d
+28. ? @ 0x00007abbc19d2609
+29. ? @ 0x00007abbc18f7353
+ (version 24.8.14.39 (official build))
+2026.12.28 13:11:56.125235 [ 79 ] {3040265a-4d3a-473b-9c77-8edcb03ab9aa} <Error> executeQuery: Code: 410. DB::Exception: clickhouse-jdbc-bridge is not running. Please, start it manually. (EXTERNAL_SERVER_IS_NOT_RESPONDING) (version 24.8.14.39 (official build)) (from 10.0.2.2:55679) (in query: select concat('jdbc(''', name, ''')') as TABLE_SCHEM, null as TABLE_CATALOG from jdbc('', 'SHOW DATASOURCES') where TABLE_SCHEM like '%' order by name), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x000000000d17d45b
+1. DB::Exception::Exception(PreformattedMessage&&, int) @ 0x0000000007db1dec
+2. DB::Exception::Exception<String>(int, FormatStringHelperImpl<std::type_identity<String>::type>, String&&) @ 0x0000000007db192b
+3. DB::IBridgeHelper::startBridgeCommand() @ 0x00000000124810ae
+4. DB::IBridgeHelper::startBridgeSync() @ 0x000000001247dfed
+5. DB::(anonymous namespace)::ITableFunctionXDBC::startBridgeIfNot(std::shared_ptr<DB::Context const>) const @ 0x000000000fb38cd5
+6. DB::(anonymous namespace)::ITableFunctionXDBC::executeImpl(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const>, String const&, DB::ColumnsDescription, bool) const @ 0x000000000fb3839f
+7. DB::ITableFunction::execute(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const>, String const&, DB::ColumnsDescription, bool, bool) const @ 0x000000000fdefbb6
+8. DB::Context::executeTableFunction(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::ITableFunction> const&) @ 0x0000000010b62c5f
+9. DB::QueryAnalyzer::resolveTableFunction(std::shared_ptr<DB::IQueryTreeNode>&, DB::IdentifierResolveScope&, DB::QueryExpressionsAliasVisitor&, bool) @ 0x0000000010aaa3e9
+10. DB::QueryAnalyzer::resolveQueryJoinTreeNode(std::shared_ptr<DB::IQueryTreeNode>&, DB::IdentifierResolveScope&, DB::QueryExpressionsAliasVisitor&) @ 0x0000000010ad629c
+11. DB::QueryAnalyzer::resolveQuery(std::shared_ptr<DB::IQueryTreeNode> const&, DB::IdentifierResolveScope&) @ 0x0000000010a9a05f
+12. DB::QueryAnalyzer::resolve(std::shared_ptr<DB::IQueryTreeNode>&, std::shared_ptr<DB::IQueryTreeNode> const&, std::shared_ptr<DB::Context const>) @ 0x0000000010a9840c
+13. DB::QueryAnalysisPass::run(std::shared_ptr<DB::IQueryTreeNode>&, std::shared_ptr<DB::Context const>) @ 0x0000000010a97ce0
+14. DB::QueryTreePassManager::run(std::shared_ptr<DB::IQueryTreeNode>) @ 0x0000000010fa2eb6
+15. DB::(anonymous namespace)::buildQueryTreeAndRunPasses(std::shared_ptr<DB::IAST> const&, DB::SelectQueryOptions const&, std::shared_ptr<DB::Context const> const&, std::shared_ptr<DB::IStorage> const&) (.llvm.5846909550072536389) @ 0x000000001107091d
+16. DB::InterpreterSelectQueryAnalyzer::InterpreterSelectQueryAnalyzer(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const> const&, DB::SelectQueryOptions const&, std::vector<String, std::allocator<String>> const&) @ 0x000000001106e8fc
+17. std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> std::__function::__policy_invoker<std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> (DB::InterpreterFactory::Arguments const&)>::__call_impl<std::__function::__default_alloc_func<DB::registerInterpreterSelectQueryAnalyzer(DB::InterpreterFactory&)::$_0, std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> (DB::InterpreterFactory::Arguments const&)>>(std::__function::__policy_storage const*, DB::InterpreterFactory::Arguments const&) (.llvm.5846909550072536389) @ 0x00000000110725e2
+18. DB::InterpreterFactory::get(std::shared_ptr<DB::IAST>&, std::shared_ptr<DB::Context>, DB::SelectQueryOptions const&) @ 0x000000001100442c
+19. DB::executeQueryImpl(char const*, char const*, std::shared_ptr<DB::Context>, DB::QueryFlags, DB::QueryProcessingStage::Enum, DB::ReadBuffer*) @ 0x00000000113bd361
+20. DB::executeQuery(DB::ReadBuffer&, DB::WriteBuffer&, bool, std::shared_ptr<DB::Context>, std::function<void (DB::QueryResultDetails const&)>, DB::QueryFlags, std::optional<DB::FormatSettings> const&, std::function<void (DB::IOutputFormat&, String const&, std::shared_ptr<DB::Context const> const&, std::optional<DB::FormatSettings> const&)>) @ 0x00000000113c2ce4
+21. DB::HTTPHandler::processQuery(DB::HTTPServerRequest&, DB::HTMLForm&, DB::HTTPServerResponse&, DB::HTTPHandler::Output&, std::optional<DB::CurrentThread::QueryScope>&, StrongTypedef<unsigned long, ProfileEvents::EventTag> const&) @ 0x00000000124c3956
+22. DB::HTTPHandler::handleRequest(DB::HTTPServerRequest&, DB::HTTPServerResponse&, StrongTypedef<unsigned long, ProfileEvents::EventTag> const&) @ 0x00000000124c78b9
+23. DB::HTTPServerConnection::run() @ 0x000000001256682a
+24. Poco::Net::TCPServerConnection::start() @ 0x000000001533c547
+25. Poco::Net::TCPServerDispatcher::run() @ 0x000000001533c9d9
+26. Poco::PooledThread::run() @ 0x0000000015309981
+27. Poco::ThreadImpl::runnableEntry(void*) @ 0x0000000015307f3d
+28. ? @ 0x00007abbc19d2609
+29. ? @ 0x00007abbc18f7353
+
+2026.12.28 13:11:56.125455 [ 79 ] {3040265a-4d3a-473b-9c77-8edcb03ab9aa} <Error> DynamicQueryHandler: Code: 410. DB::Exception: clickhouse-jdbc-bridge is not running. Please, start it manually. (EXTERNAL_SERVER_IS_NOT_RESPONDING), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x000000000d17d45b
+1. DB::Exception::Exception(PreformattedMessage&&, int) @ 0x0000000007db1dec
+2. DB::Exception::Exception<String>(int, FormatStringHelperImpl<std::type_identity<String>::type>, String&&) @ 0x0000000007db192b
+3. DB::IBridgeHelper::startBridgeCommand() @ 0x00000000124810ae
+4. DB::IBridgeHelper::startBridgeSync() @ 0x000000001247dfed
+5. DB::(anonymous namespace)::ITableFunctionXDBC::startBridgeIfNot(std::shared_ptr<DB::Context const>) const @ 0x000000000fb38cd5
+6. DB::(anonymous namespace)::ITableFunctionXDBC::executeImpl(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const>, String const&, DB::ColumnsDescription, bool) const @ 0x000000000fb3839f
+7. DB::ITableFunction::execute(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const>, String const&, DB::ColumnsDescription, bool, bool) const @ 0x000000000fdefbb6
+8. DB::Context::executeTableFunction(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::ITableFunction> const&) @ 0x0000000010b62c5f
+9. DB::QueryAnalyzer::resolveTableFunction(std::shared_ptr<DB::IQueryTreeNode>&, DB::IdentifierResolveScope&, DB::QueryExpressionsAliasVisitor&, bool) @ 0x0000000010aaa3e9
+10. DB::QueryAnalyzer::resolveQueryJoinTreeNode(std::shared_ptr<DB::IQueryTreeNode>&, DB::IdentifierResolveScope&, DB::QueryExpressionsAliasVisitor&) @ 0x0000000010ad629c
+11. DB::QueryAnalyzer::resolveQuery(std::shared_ptr<DB::IQueryTreeNode> const&, DB::IdentifierResolveScope&) @ 0x0000000010a9a05f
+12. DB::QueryAnalyzer::resolve(std::shared_ptr<DB::IQueryTreeNode>&, std::shared_ptr<DB::IQueryTreeNode> const&, std::shared_ptr<DB::Context const>) @ 0x0000000010a9840c
+13. DB::QueryAnalysisPass::run(std::shared_ptr<DB::IQueryTreeNode>&, std::shared_ptr<DB::Context const>) @ 0x0000000010a97ce0
+14. DB::QueryTreePassManager::run(std::shared_ptr<DB::IQueryTreeNode>) @ 0x0000000010fa2eb6
+15. DB::(anonymous namespace)::buildQueryTreeAndRunPasses(std::shared_ptr<DB::IAST> const&, DB::SelectQueryOptions const&, std::shared_ptr<DB::Context const> const&, std::shared_ptr<DB::IStorage> const&) (.llvm.5846909550072536389) @ 0x000000001107091d
+16. DB::InterpreterSelectQueryAnalyzer::InterpreterSelectQueryAnalyzer(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const> const&, DB::SelectQueryOptions const&, std::vector<String, std::allocator<String>> const&) @ 0x000000001106e8fc
+17. std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> std::__function::__policy_invoker<std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> (DB::InterpreterFactory::Arguments const&)>::__call_impl<std::__function::__default_alloc_func<DB::registerInterpreterSelectQueryAnalyzer(DB::InterpreterFactory&)::$_0, std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> (DB::InterpreterFactory::Arguments const&)>>(std::__function::__policy_storage const*, DB::InterpreterFactory::Arguments const&) (.llvm.5846909550072536389) @ 0x00000000110725e2
+18. DB::InterpreterFactory::get(std::shared_ptr<DB::IAST>&, std::shared_ptr<DB::Context>, DB::SelectQueryOptions const&) @ 0x000000001100442c
+19. DB::executeQueryImpl(char const*, char const*, std::shared_ptr<DB::Context>, DB::QueryFlags, DB::QueryProcessingStage::Enum, DB::ReadBuffer*) @ 0x00000000113bd361
+20. DB::executeQuery(DB::ReadBuffer&, DB::WriteBuffer&, bool, std::shared_ptr<DB::Context>, std::function<void (DB::QueryResultDetails const&)>, DB::QueryFlags, std::optional<DB::FormatSettings> const&, std::function<void (DB::IOutputFormat&, String const&, std::shared_ptr<DB::Context const> const&, std::optional<DB::FormatSettings> const&)>) @ 0x00000000113c2ce4
+21. DB::HTTPHandler::processQuery(DB::HTTPServerRequest&, DB::HTMLForm&, DB::HTTPServerResponse&, DB::HTTPHandler::Output&, std::optional<DB::CurrentThread::QueryScope>&, StrongTypedef<unsigned long, ProfileEvents::EventTag> const&) @ 0x00000000124c3956
+22. DB::HTTPHandler::handleRequest(DB::HTTPServerRequest&, DB::HTTPServerResponse&, StrongTypedef<unsigned long, ProfileEvents::EventTag> const&) @ 0x00000000124c78b9
+23. DB::HTTPServerConnection::run() @ 0x000000001256682a
+24. Poco::Net::TCPServerConnection::start() @ 0x000000001533c547
+25. Poco::Net::TCPServerDispatcher::run() @ 0x000000001533c9d9
+26. Poco::PooledThread::run() @ 0x0000000015309981
+27. Poco::ThreadImpl::runnableEntry(void*) @ 0x0000000015307f3d
+28. ? @ 0x00007abbc19d2609
+29. ? @ 0x00007abbc18f7353
+ (version 24.8.14.39 (official build))
+2026.12.28 13:12:08.820197 [ 79 ] {d9a2000f-cd1e-4d1e-9c0e-fea26654aebe} <Error> executeQuery: Code: 410. DB::Exception: clickhouse-jdbc-bridge is not running. Please, start it manually. (EXTERNAL_SERVER_IS_NOT_RESPONDING) (version 24.8.14.39 (official build)) (from 10.0.2.2:55679) (in query: select concat('jdbc(''', name, ''')') as TABLE_SCHEM, null as TABLE_CATALOG from jdbc('', 'SHOW DATASOURCES') where TABLE_SCHEM like '%' order by name), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x000000000d17d45b
+1. DB::Exception::Exception(PreformattedMessage&&, int) @ 0x0000000007db1dec
+2. DB::Exception::Exception<String>(int, FormatStringHelperImpl<std::type_identity<String>::type>, String&&) @ 0x0000000007db192b
+3. DB::IBridgeHelper::startBridgeCommand() @ 0x00000000124810ae
+4. DB::IBridgeHelper::startBridgeSync() @ 0x000000001247dfed
+5. DB::(anonymous namespace)::ITableFunctionXDBC::startBridgeIfNot(std::shared_ptr<DB::Context const>) const @ 0x000000000fb38cd5
+6. DB::(anonymous namespace)::ITableFunctionXDBC::executeImpl(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const>, String const&, DB::ColumnsDescription, bool) const @ 0x000000000fb3839f
+7. DB::ITableFunction::execute(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const>, String const&, DB::ColumnsDescription, bool, bool) const @ 0x000000000fdefbb6
+8. DB::Context::executeTableFunction(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::ITableFunction> const&) @ 0x0000000010b62c5f
+9. DB::QueryAnalyzer::resolveTableFunction(std::shared_ptr<DB::IQueryTreeNode>&, DB::IdentifierResolveScope&, DB::QueryExpressionsAliasVisitor&, bool) @ 0x0000000010aaa3e9
+10. DB::QueryAnalyzer::resolveQueryJoinTreeNode(std::shared_ptr<DB::IQueryTreeNode>&, DB::IdentifierResolveScope&, DB::QueryExpressionsAliasVisitor&) @ 0x0000000010ad629c
+11. DB::QueryAnalyzer::resolveQuery(std::shared_ptr<DB::IQueryTreeNode> const&, DB::IdentifierResolveScope&) @ 0x0000000010a9a05f
+12. DB::QueryAnalyzer::resolve(std::shared_ptr<DB::IQueryTreeNode>&, std::shared_ptr<DB::IQueryTreeNode> const&, std::shared_ptr<DB::Context const>) @ 0x0000000010a9840c
+13. DB::QueryAnalysisPass::run(std::shared_ptr<DB::IQueryTreeNode>&, std::shared_ptr<DB::Context const>) @ 0x0000000010a97ce0
+14. DB::QueryTreePassManager::run(std::shared_ptr<DB::IQueryTreeNode>) @ 0x0000000010fa2eb6
+15. DB::(anonymous namespace)::buildQueryTreeAndRunPasses(std::shared_ptr<DB::IAST> const&, DB::SelectQueryOptions const&, std::shared_ptr<DB::Context const> const&, std::shared_ptr<DB::IStorage> const&) (.llvm.5846909550072536389) @ 0x000000001107091d
+16. DB::InterpreterSelectQueryAnalyzer::InterpreterSelectQueryAnalyzer(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const> const&, DB::SelectQueryOptions const&, std::vector<String, std::allocator<String>> const&) @ 0x000000001106e8fc
+17. std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> std::__function::__policy_invoker<std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> (DB::InterpreterFactory::Arguments const&)>::__call_impl<std::__function::__default_alloc_func<DB::registerInterpreterSelectQueryAnalyzer(DB::InterpreterFactory&)::$_0, std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> (DB::InterpreterFactory::Arguments const&)>>(std::__function::__policy_storage const*, DB::InterpreterFactory::Arguments const&) (.llvm.5846909550072536389) @ 0x00000000110725e2
+18. DB::InterpreterFactory::get(std::shared_ptr<DB::IAST>&, std::shared_ptr<DB::Context>, DB::SelectQueryOptions const&) @ 0x000000001100442c
+19. DB::executeQueryImpl(char const*, char const*, std::shared_ptr<DB::Context>, DB::QueryFlags, DB::QueryProcessingStage::Enum, DB::ReadBuffer*) @ 0x00000000113bd361
+20. DB::executeQuery(DB::ReadBuffer&, DB::WriteBuffer&, bool, std::shared_ptr<DB::Context>, std::function<void (DB::QueryResultDetails const&)>, DB::QueryFlags, std::optional<DB::FormatSettings> const&, std::function<void (DB::IOutputFormat&, String const&, std::shared_ptr<DB::Context const> const&, std::optional<DB::FormatSettings> const&)>) @ 0x00000000113c2ce4
+21. DB::HTTPHandler::processQuery(DB::HTTPServerRequest&, DB::HTMLForm&, DB::HTTPServerResponse&, DB::HTTPHandler::Output&, std::optional<DB::CurrentThread::QueryScope>&, StrongTypedef<unsigned long, ProfileEvents::EventTag> const&) @ 0x00000000124c3956
+22. DB::HTTPHandler::handleRequest(DB::HTTPServerRequest&, DB::HTTPServerResponse&, StrongTypedef<unsigned long, ProfileEvents::EventTag> const&) @ 0x00000000124c78b9
+23. DB::HTTPServerConnection::run() @ 0x000000001256682a
+24. Poco::Net::TCPServerConnection::start() @ 0x000000001533c547
+25. Poco::Net::TCPServerDispatcher::run() @ 0x000000001533c9d9
+26. Poco::PooledThread::run() @ 0x0000000015309981
+27. Poco::ThreadImpl::runnableEntry(void*) @ 0x0000000015307f3d
+28. ? @ 0x00007abbc19d2609
+29. ? @ 0x00007abbc18f7353
+
+2026.12.28 13:12:08.820748 [ 79 ] {d9a2000f-cd1e-4d1e-9c0e-fea26654aebe} <Error> DynamicQueryHandler: Code: 410. DB::Exception: clickhouse-jdbc-bridge is not running. Please, start it manually. (EXTERNAL_SERVER_IS_NOT_RESPONDING), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x000000000d17d45b
+1. DB::Exception::Exception(PreformattedMessage&&, int) @ 0x0000000007db1dec
+2. DB::Exception::Exception<String>(int, FormatStringHelperImpl<std::type_identity<String>::type>, String&&) @ 0x0000000007db192b
+3. DB::IBridgeHelper::startBridgeCommand() @ 0x00000000124810ae
+4. DB::IBridgeHelper::startBridgeSync() @ 0x000000001247dfed
+5. DB::(anonymous namespace)::ITableFunctionXDBC::startBridgeIfNot(std::shared_ptr<DB::Context const>) const @ 0x000000000fb38cd5
+6. DB::(anonymous namespace)::ITableFunctionXDBC::executeImpl(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const>, String const&, DB::ColumnsDescription, bool) const @ 0x000000000fb3839f
+7. DB::ITableFunction::execute(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const>, String const&, DB::ColumnsDescription, bool, bool) const @ 0x000000000fdefbb6
+8. DB::Context::executeTableFunction(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::ITableFunction> const&) @ 0x0000000010b62c5f
+9. DB::QueryAnalyzer::resolveTableFunction(std::shared_ptr<DB::IQueryTreeNode>&, DB::IdentifierResolveScope&, DB::QueryExpressionsAliasVisitor&, bool) @ 0x0000000010aaa3e9
+10. DB::QueryAnalyzer::resolveQueryJoinTreeNode(std::shared_ptr<DB::IQueryTreeNode>&, DB::IdentifierResolveScope&, DB::QueryExpressionsAliasVisitor&) @ 0x0000000010ad629c
+11. DB::QueryAnalyzer::resolveQuery(std::shared_ptr<DB::IQueryTreeNode> const&, DB::IdentifierResolveScope&) @ 0x0000000010a9a05f
+12. DB::QueryAnalyzer::resolve(std::shared_ptr<DB::IQueryTreeNode>&, std::shared_ptr<DB::IQueryTreeNode> const&, std::shared_ptr<DB::Context const>) @ 0x0000000010a9840c
+13. DB::QueryAnalysisPass::run(std::shared_ptr<DB::IQueryTreeNode>&, std::shared_ptr<DB::Context const>) @ 0x0000000010a97ce0
+14. DB::QueryTreePassManager::run(std::shared_ptr<DB::IQueryTreeNode>) @ 0x0000000010fa2eb6
+15. DB::(anonymous namespace)::buildQueryTreeAndRunPasses(std::shared_ptr<DB::IAST> const&, DB::SelectQueryOptions const&, std::shared_ptr<DB::Context const> const&, std::shared_ptr<DB::IStorage> const&) (.llvm.5846909550072536389) @ 0x000000001107091d
+16. DB::InterpreterSelectQueryAnalyzer::InterpreterSelectQueryAnalyzer(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const> const&, DB::SelectQueryOptions const&, std::vector<String, std::allocator<String>> const&) @ 0x000000001106e8fc
+17. std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> std::__function::__policy_invoker<std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> (DB::InterpreterFactory::Arguments const&)>::__call_impl<std::__function::__default_alloc_func<DB::registerInterpreterSelectQueryAnalyzer(DB::InterpreterFactory&)::$_0, std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> (DB::InterpreterFactory::Arguments const&)>>(std::__function::__policy_storage const*, DB::InterpreterFactory::Arguments const&) (.llvm.5846909550072536389) @ 0x00000000110725e2
+18. DB::InterpreterFactory::get(std::shared_ptr<DB::IAST>&, std::shared_ptr<DB::Context>, DB::SelectQueryOptions const&) @ 0x000000001100442c
+19. DB::executeQueryImpl(char const*, char const*, std::shared_ptr<DB::Context>, DB::QueryFlags, DB::QueryProcessingStage::Enum, DB::ReadBuffer*) @ 0x00000000113bd361
+20. DB::executeQuery(DB::ReadBuffer&, DB::WriteBuffer&, bool, std::shared_ptr<DB::Context>, std::function<void (DB::QueryResultDetails const&)>, DB::QueryFlags, std::optional<DB::FormatSettings> const&, std::function<void (DB::IOutputFormat&, String const&, std::shared_ptr<DB::Context const> const&, std::optional<DB::FormatSettings> const&)>) @ 0x00000000113c2ce4
+21. DB::HTTPHandler::processQuery(DB::HTTPServerRequest&, DB::HTMLForm&, DB::HTTPServerResponse&, DB::HTTPHandler::Output&, std::optional<DB::CurrentThread::QueryScope>&, StrongTypedef<unsigned long, ProfileEvents::EventTag> const&) @ 0x00000000124c3956
+22. DB::HTTPHandler::handleRequest(DB::HTTPServerRequest&, DB::HTTPServerResponse&, StrongTypedef<unsigned long, ProfileEvents::EventTag> const&) @ 0x00000000124c78b9
+23. DB::HTTPServerConnection::run() @ 0x000000001256682a
+24. Poco::Net::TCPServerConnection::start() @ 0x000000001533c547
+25. Poco::Net::TCPServerDispatcher::run() @ 0x000000001533c9d9
+26. Poco::PooledThread::run() @ 0x0000000015309981
+27. Poco::ThreadImpl::runnableEntry(void*) @ 0x0000000015307f3d
+28. ? @ 0x00007abbc19d2609
+29. ? @ 0x00007abbc18f7353
+ (version 24.8.14.39 (official build))
+2026.12.28 13:12:13.495476 [ 80 ] {743bbbec-5be1-42dc-8053-693340570156} <Error> executeQuery: Code: 410. DB::Exception: clickhouse-jdbc-bridge is not running. Please, start it manually. (EXTERNAL_SERVER_IS_NOT_RESPONDING) (version 24.8.14.39 (official build)) (from 10.0.2.2:55693) (in query: select concat('jdbc(''', name, ''')') as TABLE_SCHEM, null as TABLE_CATALOG from jdbc('', 'SHOW DATASOURCES') where TABLE_SCHEM like '%' order by name), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x000000000d17d45b
+1. DB::Exception::Exception(PreformattedMessage&&, int) @ 0x0000000007db1dec
+2. DB::Exception::Exception<String>(int, FormatStringHelperImpl<std::type_identity<String>::type>, String&&) @ 0x0000000007db192b
+3. DB::IBridgeHelper::startBridgeCommand() @ 0x00000000124810ae
+4. DB::IBridgeHelper::startBridgeSync() @ 0x000000001247dfed
+5. DB::(anonymous namespace)::ITableFunctionXDBC::startBridgeIfNot(std::shared_ptr<DB::Context const>) const @ 0x000000000fb38cd5
+6. DB::(anonymous namespace)::ITableFunctionXDBC::executeImpl(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const>, String const&, DB::ColumnsDescription, bool) const @ 0x000000000fb3839f
+7. DB::ITableFunction::execute(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const>, String const&, DB::ColumnsDescription, bool, bool) const @ 0x000000000fdefbb6
+8. DB::Context::executeTableFunction(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::ITableFunction> const&) @ 0x0000000010b62c5f
+9. DB::QueryAnalyzer::resolveTableFunction(std::shared_ptr<DB::IQueryTreeNode>&, DB::IdentifierResolveScope&, DB::QueryExpressionsAliasVisitor&, bool) @ 0x0000000010aaa3e9
+10. DB::QueryAnalyzer::resolveQueryJoinTreeNode(std::shared_ptr<DB::IQueryTreeNode>&, DB::IdentifierResolveScope&, DB::QueryExpressionsAliasVisitor&) @ 0x0000000010ad629c
+11. DB::QueryAnalyzer::resolveQuery(std::shared_ptr<DB::IQueryTreeNode> const&, DB::IdentifierResolveScope&) @ 0x0000000010a9a05f
+12. DB::QueryAnalyzer::resolve(std::shared_ptr<DB::IQueryTreeNode>&, std::shared_ptr<DB::IQueryTreeNode> const&, std::shared_ptr<DB::Context const>) @ 0x0000000010a9840c
+13. DB::QueryAnalysisPass::run(std::shared_ptr<DB::IQueryTreeNode>&, std::shared_ptr<DB::Context const>) @ 0x0000000010a97ce0
+14. DB::QueryTreePassManager::run(std::shared_ptr<DB::IQueryTreeNode>) @ 0x0000000010fa2eb6
+15. DB::(anonymous namespace)::buildQueryTreeAndRunPasses(std::shared_ptr<DB::IAST> const&, DB::SelectQueryOptions const&, std::shared_ptr<DB::Context const> const&, std::shared_ptr<DB::IStorage> const&) (.llvm.5846909550072536389) @ 0x000000001107091d
+16. DB::InterpreterSelectQueryAnalyzer::InterpreterSelectQueryAnalyzer(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const> const&, DB::SelectQueryOptions const&, std::vector<String, std::allocator<String>> const&) @ 0x000000001106e8fc
+17. std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> std::__function::__policy_invoker<std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> (DB::InterpreterFactory::Arguments const&)>::__call_impl<std::__function::__default_alloc_func<DB::registerInterpreterSelectQueryAnalyzer(DB::InterpreterFactory&)::$_0, std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> (DB::InterpreterFactory::Arguments const&)>>(std::__function::__policy_storage const*, DB::InterpreterFactory::Arguments const&) (.llvm.5846909550072536389) @ 0x00000000110725e2
+18. DB::InterpreterFactory::get(std::shared_ptr<DB::IAST>&, std::shared_ptr<DB::Context>, DB::SelectQueryOptions const&) @ 0x000000001100442c
+19. DB::executeQueryImpl(char const*, char const*, std::shared_ptr<DB::Context>, DB::QueryFlags, DB::QueryProcessingStage::Enum, DB::ReadBuffer*) @ 0x00000000113bd361
+20. DB::executeQuery(DB::ReadBuffer&, DB::WriteBuffer&, bool, std::shared_ptr<DB::Context>, std::function<void (DB::QueryResultDetails const&)>, DB::QueryFlags, std::optional<DB::FormatSettings> const&, std::function<void (DB::IOutputFormat&, String const&, std::shared_ptr<DB::Context const> const&, std::optional<DB::FormatSettings> const&)>) @ 0x00000000113c2ce4
+21. DB::HTTPHandler::processQuery(DB::HTTPServerRequest&, DB::HTMLForm&, DB::HTTPServerResponse&, DB::HTTPHandler::Output&, std::optional<DB::CurrentThread::QueryScope>&, StrongTypedef<unsigned long, ProfileEvents::EventTag> const&) @ 0x00000000124c3956
+22. DB::HTTPHandler::handleRequest(DB::HTTPServerRequest&, DB::HTTPServerResponse&, StrongTypedef<unsigned long, ProfileEvents::EventTag> const&) @ 0x00000000124c78b9
+23. DB::HTTPServerConnection::run() @ 0x000000001256682a
+24. Poco::Net::TCPServerConnection::start() @ 0x000000001533c547
+25. Poco::Net::TCPServerDispatcher::run() @ 0x000000001533c9d9
+26. Poco::PooledThread::run() @ 0x0000000015309981
+27. Poco::ThreadImpl::runnableEntry(void*) @ 0x0000000015307f3d
+28. ? @ 0x00007abbc19d2609
+29. ? @ 0x00007abbc18f7353
+
+2026.12.28 13:12:13.495627 [ 80 ] {743bbbec-5be1-42dc-8053-693340570156} <Error> DynamicQueryHandler: Code: 410. DB::Exception: clickhouse-jdbc-bridge is not running. Please, start it manually. (EXTERNAL_SERVER_IS_NOT_RESPONDING), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x000000000d17d45b
+1. DB::Exception::Exception(PreformattedMessage&&, int) @ 0x0000000007db1dec
+2. DB::Exception::Exception<String>(int, FormatStringHelperImpl<std::type_identity<String>::type>, String&&) @ 0x0000000007db192b
+3. DB::IBridgeHelper::startBridgeCommand() @ 0x00000000124810ae
+4. DB::IBridgeHelper::startBridgeSync() @ 0x000000001247dfed
+5. DB::(anonymous namespace)::ITableFunctionXDBC::startBridgeIfNot(std::shared_ptr<DB::Context const>) const @ 0x000000000fb38cd5
+6. DB::(anonymous namespace)::ITableFunctionXDBC::executeImpl(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const>, String const&, DB::ColumnsDescription, bool) const @ 0x000000000fb3839f
+7. DB::ITableFunction::execute(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const>, String const&, DB::ColumnsDescription, bool, bool) const @ 0x000000000fdefbb6
+8. DB::Context::executeTableFunction(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::ITableFunction> const&) @ 0x0000000010b62c5f
+9. DB::QueryAnalyzer::resolveTableFunction(std::shared_ptr<DB::IQueryTreeNode>&, DB::IdentifierResolveScope&, DB::QueryExpressionsAliasVisitor&, bool) @ 0x0000000010aaa3e9
+10. DB::QueryAnalyzer::resolveQueryJoinTreeNode(std::shared_ptr<DB::IQueryTreeNode>&, DB::IdentifierResolveScope&, DB::QueryExpressionsAliasVisitor&) @ 0x0000000010ad629c
+11. DB::QueryAnalyzer::resolveQuery(std::shared_ptr<DB::IQueryTreeNode> const&, DB::IdentifierResolveScope&) @ 0x0000000010a9a05f
+12. DB::QueryAnalyzer::resolve(std::shared_ptr<DB::IQueryTreeNode>&, std::shared_ptr<DB::IQueryTreeNode> const&, std::shared_ptr<DB::Context const>) @ 0x0000000010a9840c
+13. DB::QueryAnalysisPass::run(std::shared_ptr<DB::IQueryTreeNode>&, std::shared_ptr<DB::Context const>) @ 0x0000000010a97ce0
+14. DB::QueryTreePassManager::run(std::shared_ptr<DB::IQueryTreeNode>) @ 0x0000000010fa2eb6
+15. DB::(anonymous namespace)::buildQueryTreeAndRunPasses(std::shared_ptr<DB::IAST> const&, DB::SelectQueryOptions const&, std::shared_ptr<DB::Context const> const&, std::shared_ptr<DB::IStorage> const&) (.llvm.5846909550072536389) @ 0x000000001107091d
+16. DB::InterpreterSelectQueryAnalyzer::InterpreterSelectQueryAnalyzer(std::shared_ptr<DB::IAST> const&, std::shared_ptr<DB::Context const> const&, DB::SelectQueryOptions const&, std::vector<String, std::allocator<String>> const&) @ 0x000000001106e8fc
+17. std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> std::__function::__policy_invoker<std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> (DB::InterpreterFactory::Arguments const&)>::__call_impl<std::__function::__default_alloc_func<DB::registerInterpreterSelectQueryAnalyzer(DB::InterpreterFactory&)::$_0, std::unique_ptr<DB::IInterpreter, std::default_delete<DB::IInterpreter>> (DB::InterpreterFactory::Arguments const&)>>(std::__function::__policy_storage const*, DB::InterpreterFactory::Arguments const&) (.llvm.5846909550072536389) @ 0x00000000110725e2
+18. DB::InterpreterFactory::get(std::shared_ptr<DB::IAST>&, std::shared_ptr<DB::Context>, DB::SelectQueryOptions const&) @ 0x000000001100442c
+19. DB::executeQueryImpl(char const*, char const*, std::shared_ptr<DB::Context>, DB::QueryFlags, DB::QueryProcessingStage::Enum, DB::ReadBuffer*) @ 0x00000000113bd361
+20. DB::executeQuery(DB::ReadBuffer&, DB::WriteBuffer&, bool, std::shared_ptr<DB::Context>, std::function<void (DB::QueryResultDetails const&)>, DB::QueryFlags, std::optional<DB::FormatSettings> const&, std::function<void (DB::IOutputFormat&, String const&, std::shared_ptr<DB::Context const> const&, std::optional<DB::FormatSettings> const&)>) @ 0x00000000113c2ce4
+21. DB::HTTPHandler::processQuery(DB::HTTPServerRequest&, DB::HTMLForm&, DB::HTTPServerResponse&, DB::HTTPHandler::Output&, std::optional<DB::CurrentThread::QueryScope>&, StrongTypedef<unsigned long, ProfileEvents::EventTag> const&) @ 0x00000000124c3956
+22. DB::HTTPHandler::handleRequest(DB::HTTPServerRequest&, DB::HTTPServerResponse&, StrongTypedef<unsigned long, ProfileEvents::EventTag> const&) @ 0x00000000124c78b9
+23. DB::HTTPServerConnection::run() @ 0x000000001256682a
+24. Poco::Net::TCPServerConnection::start() @ 0x000000001533c547
+25. Poco::Net::TCPServerDispatcher::run() @ 0x000000001533c9d9
+26. Poco::PooledThread::run() @ 0x0000000015309981
+27. Poco::ThreadImpl::runnableEntry(void*) @ 0x0000000015307f3d
+28. ? @ 0x00007abbc19d2609
+29. ? @ 0x00007abbc18f7353
+ (version 24.8.14.39 (official build))
+2026.12.28 13:14:38.097143 [ 617 ] {} <Error> StorageKafka (russia_real_estate_queue): [client.id:ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue] [rdk:ERROR] [thrd:app]: ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue#consumer-1: kafka:9092/1: Disconnected (after 511801ms in state UP)
+2026.12.28 13:14:38.098775 [ 617 ] {} <Error> StorageKafka (russia_real_estate_queue): [client.id:ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue] [rdk:ERROR] [thrd:app]: ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue#consumer-1: GroupCoordinator: kafka:9092: Disconnected (after 510568ms in state UP)
+2026.12.28 13:14:38.105069 [ 764 ] {} <Error> StorageKafka (russia_real_estate_queue): [client.id:ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue] [rdk:ERROR] [thrd:GroupCoordinator]: 2/2 brokers are down
+2026.12.28 13:14:38.105104 [ 617 ] {} <Error> StorageKafka (russia_real_estate_queue): [client.id:ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue] [rdk:ERROR] [thrd:app]: ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue#consumer-1: kafka:9092/1: Disconnected while requesting ApiVersion: might be caused by incorrect security.protocol configuration (connecting to a SSL listener?) or broker version is < 0.10 (see api.version.request) (after 6ms in state APIVERSION_QUERY)
+2026.12.28 13:14:38.105122 [ 617 ] {} <Error> StorageKafka (russia_real_estate_queue): [client.id:ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue] [rdk:ERROR] [thrd:app]: ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue#consumer-1: GroupCoordinator: kafka:9092: Disconnected (after 5ms in state APIVERSION_QUERY, 1 identical error(s) suppressed)
+2026.12.28 13:14:38.500256 [ 764 ] {} <Error> StorageKafka (russia_real_estate_queue): [client.id:ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue] [rdk:FAIL] [thrd:GroupCoordinator]: GroupCoordinator: kafka:9092: Connect to ipv4#172.24.0.2:9092 failed: Connection refused (after 0ms in state CONNECT)
+2026.12.28 13:14:38.511265 [ 617 ] {} <Error> StorageKafka (russia_real_estate_queue): [client.id:ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue] [rdk:ERROR] [thrd:app]: ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue#consumer-1: GroupCoordinator: kafka:9092: Connect to ipv4#172.24.0.2:9092 failed: Connection refused (after 0ms in state CONNECT)
+2026.12.28 13:14:38.512866 [ 767 ] {} <Error> StorageKafka (russia_real_estate_queue): [client.id:ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue] [rdk:FAIL] [thrd:kafka:9092/bootstrap]: kafka:9092/1: Connect to ipv4#172.24.0.2:9092 failed: Connection refused (after 1ms in state CONNECT)
+2026.12.28 13:14:38.512917 [ 617 ] {} <Error> StorageKafka (russia_real_estate_queue): [client.id:ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue] [rdk:ERROR] [thrd:app]: ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue#consumer-1: kafka:9092/1: Connect to ipv4#172.24.0.2:9092 failed: Connection refused (after 1ms in state CONNECT)
+2026.12.28 13:14:39.501575 [ 767 ] {} <Error> StorageKafka (russia_real_estate_queue): [client.id:ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue] [rdk:FAIL] [thrd:kafka:9092/bootstrap]: kafka:9092/1: Connect to ipv4#172.24.0.2:9092 failed: Connection refused (after 5ms in state CONNECT, 1 identical error(s) suppressed)
+2026.12.28 13:14:40.177625 [ 621 ] {} <Error> StorageKafka (russia_real_estate_queue): [client.id:ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue] [rdk:ERROR] [thrd:app]: ClickHouse-clickhouse-single-node-staging-russia_real_estate_queue#consumer-1: kafka:9092/1: Connect to ipv4#172.24.0.2:9092 failed: Connection refused (after 5ms in state CONNECT, 1 identical error(s) suppressed)

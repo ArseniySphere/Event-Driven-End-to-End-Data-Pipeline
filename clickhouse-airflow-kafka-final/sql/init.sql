@@ -69,9 +69,34 @@ TTL toDateTime(record_inserted_at) + INTERVAL 30 DAY DELETE;
 
 
 
--- mv Kafka â raw
+-- MV Kafka â raw
 CREATE MATERIALIZED VIEW IF NOT EXISTS staging.mv_russia_real_estate_kafka
 TO staging.russia_real_estate_raw
+(
+    price Nullable(String),
+    date Nullable(String),
+    time Nullable(String),
+    geo_lat Nullable(String),
+    geo_lon Nullable(String),
+    region Nullable(String),
+    building_type Nullable(String),
+    level Nullable(String),
+    levels Nullable(String),
+    rooms Nullable(String),
+    area Nullable(String),
+    kitchen_area Nullable(String),
+    object_type Nullable(String),
+
+    _message_timestamp Nullable(DateTime64(3, 'Europe/Moscow')),
+    record_inserted_at DateTime64(3, 'Europe/Moscow'),
+
+    _topic LowCardinality(String),
+    _partition UInt64,
+    _offset UInt64,
+
+    _error Nullable(String),
+    _raw_message Nullable(String)
+)
 AS
 SELECT
     price,
@@ -496,7 +521,20 @@ CREATE MATERIALIZED VIEW IF NOT EXISTS
     data_marts.mv_russia_real_estate_region_mart
 
 TO data_marts.russia_real_estate_region_mart
+(
+    event_date Date,
+    region UInt32,
 
+    events_cnt AggregateFunction(count),
+
+    price_sum AggregateFunction(sum, Decimal(18, 2)),
+    price_avg AggregateFunction(avg, Float64),
+
+    price_min AggregateFunction(min, Decimal(18, 2)),
+    price_max AggregateFunction(max, Decimal(18, 2)),
+
+    price_p95 AggregateFunction(quantileTDigest(0.95), Float64)
+)
 AS
 SELECT
     toDate(event_time) AS event_date,
@@ -589,7 +627,28 @@ CREATE MATERIALIZED VIEW IF NOT EXISTS
     data_marts.mv_russia_real_estate_building_mart
 
 TO data_marts.russia_real_estate_building_mart
+(
+    event_date Date,
 
+    building_type Enum8(
+        'code_0' = 0,
+        'code_1' = 1,
+        'code_2' = 2,
+        'code_3' = 3,
+        'code_4' = 4,
+        'code_5' = 5
+    ),
+
+    events_cnt AggregateFunction(count),
+
+    price_sum AggregateFunction(sum, Decimal(18, 2)),
+    price_avg AggregateFunction(avg, Float64),
+
+    price_min AggregateFunction(min, Decimal(18, 2)),
+    price_max AggregateFunction(max, Decimal(18, 2)),
+
+    price_p95 AggregateFunction(quantileTDigest(0.95), Float64)
+)
 AS
 SELECT
     toDate(event_time) AS event_date,

@@ -3701,3 +3701,423 @@ my id: 1, leader: 1, term: 1
 2026.12.27 20:27:09.598773 [ 1 ] {} <Information> Application: Background threads finished in 6 ms
 2026.12.27 20:27:09.598782 [ 1 ] {} <Information> Application: shutting down
 2026.12.27 20:27:09.598806 [ 30 ] {} <Information> BaseDaemon: Stop SignalListener thread
+2026.12.28 09:59:15.373420 [ 1 ] {} <Information> Application: Starting ClickHouse Keeper 26.3.32.14 (revision: 54539, git hash: b7f898857106bcc1f37ea1b805d53cbc95715bc1, build id: 05A07DC8518B72D8B9E15BD823298C40FB7FBBE9), PID 1
+2026.12.28 09:59:15.373452 [ 1 ] {} <Information> Application: starting up
+2026.12.28 09:59:15.373461 [ 1 ] {} <Information> Application: OS Name = Linux, OS Version = 6.8.0-155-generic, OS Architecture = x86_64
+2026.12.28 09:59:15.389238 [ 1 ] {} <Information> Application: keeper_server.max_memory_usage_soft_limit is set to 7.13 GiB
+2026.12.28 09:59:15.394444 [ 1 ] {} <Information> CgroupsReader: Will create cgroup reader from '/sys/fs/cgroup/' (cgroups version: v2)
+2026.12.28 09:59:15.394472 [ 1 ] {} <Information> MemoryWorker: Starting background memory thread with period of 50ms, using Cgroups as source, purging dirty pages enabled (total memory threshold ratio: 0.9, dirty pages threshold ratio: 0.2, page size: 4096)
+2026.12.28 09:59:15.396144 [ 32 ] {} <Information> MemoryWorker: Default dirty pages decay period: 5000ms
+2026.12.28 09:59:15.429642 [ 1 ] {} <Information> AsynchronousMetrics: Will use cgroup reader from '/sys/fs/cgroup/' (cgroups version: v2)
+2026.12.28 09:59:15.434568 [ 1 ] {} <Information> Context: Cannot connect to ZooKeeper (or Keeper) before internal Keeper start, will wait for Keeper synchronously
+2026.12.28 09:59:15.436453 [ 1 ] {} <Information> KeeperContext: Keeper feature flag FILTERED_LIST: enabled
+2026.12.28 09:59:15.436893 [ 1 ] {} <Information> KeeperContext: Keeper feature flag MULTI_READ: enabled
+2026.12.28 09:59:15.437670 [ 1 ] {} <Information> KeeperContext: Keeper feature flag CHECK_NOT_EXISTS: enabled
+2026.12.28 09:59:15.437711 [ 1 ] {} <Information> KeeperContext: Keeper feature flag CREATE_IF_NOT_EXISTS: enabled
+2026.12.28 09:59:15.437725 [ 1 ] {} <Information> KeeperContext: Keeper feature flag REMOVE_RECURSIVE: enabled
+2026.12.28 09:59:15.437738 [ 1 ] {} <Information> KeeperContext: Keeper feature flag MULTI_WATCHES: enabled
+2026.12.28 09:59:15.437754 [ 1 ] {} <Information> KeeperContext: Keeper feature flag CHECK_STAT: enabled
+2026.12.28 09:59:15.437768 [ 1 ] {} <Information> KeeperContext: Keeper feature flag PERSISTENT_WATCHES: enabled
+2026.12.28 09:59:15.437781 [ 1 ] {} <Information> KeeperContext: Keeper feature flag CREATE_WITH_STATS: disabled
+2026.12.28 09:59:15.437794 [ 1 ] {} <Information> KeeperContext: Keeper feature flag TRY_REMOVE: enabled
+2026.12.28 09:59:15.437983 [ 1 ] {} <Information> KeeperContext: Keeper feature flag LIST_WITH_STAT_AND_DATA: enabled
+2026.12.28 09:59:15.446155 [ 31 ] {} <Information> MemoryTracker: Correcting the value of global memory tracker from 24.64 MiB to 37.04 MiB
+2026.12.28 09:59:15.525783 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.28 09:59:15.572785 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::KeeperStateManager(int, String const&, String const&, Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::KeeperContext>) @ 0x0000000015ae8d53
+7. DB::KeeperServer::KeeperServer(std::shared_ptr<DB::KeeperConfigurationAndSettings> const&, Poco::Util::AbstractConfiguration const&, ConcurrentBoundedQueue<DB::KeeperResponseForSession>&, ConcurrentBoundedQueue<DB::CreateSnapshotTask>&, std::shared_ptr<DB::KeeperContext>, DB::KeeperSnapshotManagerS3&, std::function<void (unsigned long, DB::KeeperRequestForSession const&)>) @ 0x0000000015a448fd
+8. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a11d82
+9. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+10. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+11. Poco::Util::Application::run() @ 0x00000000188a7ff1
+12. DB::Keeper::run() @ 0x000000000a3488ba
+13. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+14. main @ 0x000000000a345f1d
+15. __pow_finite @ 0x0000000000029d90
+16. __remainder_finite @ 0x0000000000029e40
+17. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.28 09:59:15.575852 [ 1 ] {} <Warning> KeeperLogStore: No logs exists in /var/lib/clickhouse/coordination/log. It's Ok if it's the first run of clickhouse-keeper.
+2026.12.28 09:59:15.579148 [ 1 ] {} <Information> KeeperLogStore: force_sync enabled
+2026.12.28 09:59:15.580987 [ 1 ] {} <Warning> KeeperLogStore: Removing all changelogs
+2026.12.28 09:59:15.581845 [ 1 ] {} <Information> KeeperServer: No config in log store and snapshot, probably it's initial run. Will use config from .xml on disk
+2026.12.28 09:59:15.587289 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.28 09:59:15.587640 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperServer::startup(Poco::Util::AbstractConfiguration const&, bool) @ 0x0000000015a4d917
+7. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a12202
+8. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+9. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+10. Poco::Util::Application::run() @ 0x00000000188a7ff1
+11. DB::Keeper::run() @ 0x000000000a3488ba
+12. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+13. main @ 0x000000000a345f1d
+14. __pow_finite @ 0x0000000000029d90
+15. __remainder_finite @ 0x0000000000029e40
+16. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.28 09:59:15.611955 [ 46 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_0, current threads: 0
+2026.12.28 09:59:15.612945 [ 49 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_3, current threads: 0
+2026.12.28 09:59:15.612164 [ 48 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_2, current threads: 0
+2026.12.28 09:59:15.615855 [ 1 ] {} <Information> RaftInstance: Raft ASIO listener initiated on :::9234, unsecured
+2026.12.28 09:59:15.613732 [ 51 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_5, current threads: 1
+2026.12.28 09:59:15.613813 [ 52 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_6, current threads: 1
+2026.12.28 09:59:15.614027 [ 53 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_7, current threads: 1
+2026.12.28 09:59:15.614158 [ 54 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_8, current threads: 1
+2026.12.28 09:59:15.614731 [ 55 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_9, current threads: 1
+2026.12.28 09:59:15.614832 [ 56 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_10, current threads: 1
+2026.12.28 09:59:15.614921 [ 57 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_11, current threads: 1
+2026.12.28 09:59:15.614992 [ 50 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_12, current threads: 1
+2026.12.28 09:59:15.612068 [ 47 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_1, current threads: 0
+2026.12.28 09:59:15.615082 [ 58 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_13, current threads: 1
+2026.12.28 09:59:15.615567 [ 59 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_14, current threads: 1
+2026.12.28 09:59:15.616693 [ 45 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_15, current threads: 14
+2026.12.28 09:59:15.613301 [ 44 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_4, current threads: 0
+2026.12.28 09:59:15.618006 [ 1 ] {} <Information> RaftInstance: parameters: election timeout range 1000 - 2000, heartbeat 500, leadership expiry 10000, max batch 100, backoff 50, snapshot distance 100000, enable randomized snapshot creation NO, log sync stop gap 99999, use new joiner type NO, reserved logs 100000, client timeout 10000, auto forwarding on, API call type async, custom commit quorum size 0, custom election quorum size 0, snapshot receiver included, leadership transfer wait time 0, grace period of lagging state machine 0, snapshot IO: blocking, parallel log appending: on, streaming mode max log gap 0, max bytes 0
+2026.12.28 09:59:15.622596 [ 1 ] {} <Information> RaftInstance: new election timeout range: 1000 - 2000
+2026.12.28 09:59:15.622834 [ 1 ] {} <Information> RaftInstance:    === INIT RAFT SERVER ===
+commit index 0
+term 0
+election timer allowed
+catching-up no
+log store start 1, end 0
+config log idx 0, prev log idx 0
+ -- ASYNC REPLICATION --
+2026.12.28 09:59:15.622863 [ 1 ] {} <Information> RaftInstance: peer 1: DC ID 0, clickhouse-keeper-01:9234, voting member, 1
+my id: 1, voting_member
+num peers: 0
+2026.12.28 09:59:15.622914 [ 1 ] {} <Information> RaftInstance: global manager does not exist. will use local thread for commit and append
+2026.12.28 09:59:15.632810 [ 1 ] {} <Information> RaftInstance: wait for HB, for 50 + [1000, 2000] ms
+2026.12.28 09:59:15.640514 [ 61 ] {} <Information> RaftInstance: bg append_entries thread initiated
+2026.12.28 09:59:17.358356 [ 49 ] {} <Warning> RaftInstance: Election timeout, initiate leader election
+2026.12.28 09:59:17.358658 [ 49 ] {} <Information> RaftInstance: [PRIORITY] decay, target 1 -> 1, mine 1
+2026.12.28 09:59:17.358726 [ 49 ] {} <Information> RaftInstance: [ELECTION TIMEOUT] current role: follower, log last term 0, state term 0, target p 1, my p 1, hb dead, pre-vote NOT done
+2026.12.28 09:59:17.362462 [ 49 ] {} <Information> RaftInstance: [VOTE INIT] my id 1, my role candidate, term 1, log idx 0, log term 0, priority (target 1 / mine 1)
+2026.12.28 09:59:17.362481 [ 49 ] {} <Information> RaftInstance: number of pending commit elements: 0
+2026.12.28 09:59:17.362484 [ 49 ] {} <Information> RaftInstance: state machine commit index 0, precommit index 0, last log index 0
+2026.12.28 09:59:17.368150 [ 49 ] {} <Information> RaftInstance: [BECOME LEADER] appended new config at 1
+2026.12.28 09:59:17.368253 [ 60 ] {} <Information> RaftInstance: config at index 1 is committed, prev config log idx 0
+2026.12.28 09:59:17.368351 [ 60 ] {} <Information> RaftInstance: new config log idx 1, prev log idx 0, cur config log idx 0, prev log idx 0
+2026.12.28 09:59:17.368395 [ 60 ] {} <Information> RaftInstance: new configuration: log idx 1, prev log idx 0
+peer 1, DC ID 0, clickhouse-keeper-01:9234, voting member, regular member, 1
+my id: 1, leader: 1, term: 1
+2026.12.28 09:59:17.370286 [ 1 ] {} <Information> Application: Listening for Keeper (tcp): 0.0.0.0:9181
+2026.12.28 09:59:17.399662 [ 1 ] {} <Information> Application: keeper_server.max_memory_usage_soft_limit is set to 7.13 GiB
+2026.12.28 09:59:17.411211 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.28 09:59:17.417563 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&, DB::CoordinationSettings const&) const @ 0x0000000015aed8cb
+7. DB::KeeperServer::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&) @ 0x0000000015a541bc
+8. DB::KeeperDispatcher::updateConfiguration(Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a1ea41
+9. DB::Context::updateKeeperConfiguration(Poco::Util::AbstractConfiguration const&) const @ 0x0000000013cfd5cc
+10. void std::__function::__policy_func<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>::__call_func[abi:fe210105]<DB::Keeper::main(std::vector<String, std::allocator<String>> const&)::$_8>(std::__function::__policy_storage const*, Poco::AutoPtr<Poco::Util::AbstractConfiguration>&&, bool) @ 0x000000000a3598d9
+11. DB::ConfigReloader::reloadIfNewer(bool, bool, bool, bool) @ 0x00000000120865db
+12. DB::ConfigReloader::ConfigReloader(std::basic_string_view<char, std::char_traits<char>>, std::vector<String, std::allocator<String>> const&, String const&, std::unique_ptr<zkutil::ZooKeeperNodeCache, std::default_delete<zkutil::ZooKeeperNodeCache>>&&, std::shared_ptr<Poco::Event> const&, std::function<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>&&) @ 0x0000000012084c6d
+13. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34ce28
+14. Poco::Util::Application::run() @ 0x00000000188a7ff1
+15. DB::Keeper::run() @ 0x000000000a3488ba
+16. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+17. main @ 0x000000000a345f1d
+18. __pow_finite @ 0x0000000000029d90
+19. __remainder_finite @ 0x0000000000029e40
+20. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.28 09:59:17.418605 [ 1 ] {} <Information> CertificateReloader: One of paths is empty. Cannot apply new configuration for certificates. Fill all paths and try again.
+2026.12.28 09:59:17.419367 [ 1 ] {} <Information> CertificateReloader: One of paths is empty. Cannot apply new configuration for certificates. Fill all paths and try again.
+2026.12.28 09:59:17.419865 [ 1 ] {} <Information> CgroupsMemoryUsageObserver: Started cgroup current memory usage observer thread
+2026.12.28 09:59:17.419976 [ 1 ] {} <Information> Application: Ready for connections.
+2026.12.28 09:59:17.421323 [ 68 ] {} <Information> CgroupsMemoryUsageObserver: Memory amount initially available to the process is 7.92 GiB
+2026.12.28 09:59:20.457164 [ 32 ] {} <Information> MemoryWorker: Setting jemalloc's dirty pages decay period to 0ms (disabling automatic decay) because of high memory usage for a longer period of time (> 5000ms). This should provide server with more memory but it could negatively impact the performance
+2026.12.28 09:59:22.090854 [ 33 ] {} <Information> KeeperTCPHandler: Requesting session ID for the new client
+2026.12.28 09:59:22.096087 [ 33 ] {} <Information> KeeperTCPHandler: Received session ID 1
+2026.12.28 10:03:24.261192 [ 30 ] {} <Information> Application: Received termination signal (Terminated)
+2026.12.28 10:03:24.261562 [ 1 ] {} <Information> CgroupsMemoryUsageObserver: Stopped cgroup current memory usage observer thread
+2026.12.28 10:03:24.261570 [ 1 ] {} <Information> Application: Shutting down.
+2026.12.28 10:03:24.264881 [ 64 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:03:24.265720 [ 1 ] {} <Information> Application: Closed all listening sockets.
+2026.12.28 10:03:24.265726 [ 1 ] {} <Information> Application: Closed connections to Keeper.
+2026.12.28 10:03:24.341643 [ 1 ] {} <Information> RaftInstance: shutting down raft core
+2026.12.28 10:03:24.341685 [ 1 ] {} <Information> RaftInstance: sent stop signal to the commit thread.
+2026.12.28 10:03:24.341689 [ 1 ] {} <Information> RaftInstance: cancelled all schedulers.
+2026.12.28 10:03:24.341895 [ 1 ] {} <Information> RaftInstance: commit thread stopped.
+2026.12.28 10:03:24.341947 [ 1 ] {} <Information> RaftInstance: all pending commit elements dropped.
+2026.12.28 10:03:24.341951 [ 1 ] {} <Information> RaftInstance: reset all pointers.
+2026.12.28 10:03:24.341960 [ 1 ] {} <Information> RaftInstance: joined terminated commit thread.
+2026.12.28 10:03:24.341990 [ 61 ] {} <Information> RaftInstance: bg append_entries thread terminated
+2026.12.28 10:03:24.342002 [ 1 ] {} <Information> RaftInstance: sent stop signal to background append thread.
+2026.12.28 10:03:24.342006 [ 1 ] {} <Information> RaftInstance: clean up auto-forwarding queue: 0 elems
+2026.12.28 10:03:24.342010 [ 1 ] {} <Information> RaftInstance: clean up auto-forwarding clients
+2026.12.28 10:03:24.342134 [ 1 ] {} <Information> RaftInstance: raft_server shutdown completed.
+2026.12.28 10:03:24.342172 [ 1 ] {} <Information> RaftInstance: manually create a snapshot on 30
+2026.12.28 10:03:24.342177 [ 1 ] {} <Information> RaftInstance: creating a snapshot for index 30
+2026.12.28 10:03:24.342181 [ 1 ] {} <Information> RaftInstance: create snapshot idx 30 log_term 1
+2026.12.28 10:03:24.342205 [ 1 ] {} <Information> KeeperStateMachine: Creating a snapshot during shutdown because 'create_snapshot_on_exit' is enabled.
+2026.12.28 10:03:24.347054 [ 1 ] {} <Information> RaftInstance: snapshot idx 30 log_term 1 created, compact the log store if needed
+2026.12.28 10:03:24.347102 [ 1 ] {} <Information> RaftInstance: create snapshot idx 30 log_term 1 done: 4917 us elapsed
+2026.12.28 10:03:24.347699 [ 48 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_2, remaining threads: 15
+2026.12.28 10:03:24.347754 [ 49 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_3, remaining threads: 14
+2026.12.28 10:03:24.347790 [ 52 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_6, remaining threads: 13
+2026.12.28 10:03:24.347806 [ 58 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_13, remaining threads: 12
+2026.12.28 10:03:24.347807 [ 59 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_14, remaining threads: 11
+2026.12.28 10:03:24.347821 [ 57 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_11, remaining threads: 10
+2026.12.28 10:03:24.347881 [ 47 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_1, remaining threads: 9
+2026.12.28 10:03:24.347899 [ 50 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_12, remaining threads: 8
+2026.12.28 10:03:24.347996 [ 53 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_7, remaining threads: 7
+2026.12.28 10:03:24.348032 [ 46 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_0, remaining threads: 6
+2026.12.28 10:03:24.348047 [ 56 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_10, remaining threads: 5
+2026.12.28 10:03:24.348059 [ 55 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_9, remaining threads: 4
+2026.12.28 10:03:24.348071 [ 54 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_8, remaining threads: 3
+2026.12.28 10:03:24.348083 [ 44 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_4, remaining threads: 2
+2026.12.28 10:03:24.348189 [ 45 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_15, remaining threads: 1
+2026.12.28 10:03:24.348251 [ 51 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_5, remaining threads: 0
+2026.12.28 10:03:24.349899 [ 1 ] {} <Information> KeeperSnapshotManagerS3: KeeperSnapshotManagerS3 shut down
+2026.12.28 10:03:24.352338 [ 1 ] {} <Information> KeeperLogStore: Changelog is shut down
+2026.12.28 10:03:24.353954 [ 1 ] {} <Information> Application: Waiting for background threads
+2026.12.28 10:03:24.359631 [ 1 ] {} <Information> Application: Background threads finished in 5 ms
+2026.12.28 10:03:24.359642 [ 1 ] {} <Information> Application: shutting down
+2026.12.28 10:03:24.359697 [ 30 ] {} <Information> BaseDaemon: Stop SignalListener thread
+2026.12.28 10:04:05.847298 [ 1 ] {} <Information> Application: Starting ClickHouse Keeper 26.3.32.14 (revision: 54539, git hash: b7f898857106bcc1f37ea1b805d53cbc95715bc1, build id: 05A07DC8518B72D8B9E15BD823298C40FB7FBBE9), PID 1
+2026.12.28 10:04:05.847455 [ 1 ] {} <Information> Application: starting up
+2026.12.28 10:04:05.847487 [ 1 ] {} <Information> Application: OS Name = Linux, OS Version = 6.8.0-155-generic, OS Architecture = x86_64
+2026.12.28 10:04:05.848024 [ 1 ] {} <Information> Application: keeper_server.max_memory_usage_soft_limit is set to 7.13 GiB
+2026.12.28 10:04:05.851843 [ 1 ] {} <Information> CgroupsReader: Will create cgroup reader from '/sys/fs/cgroup/' (cgroups version: v2)
+2026.12.28 10:04:05.852205 [ 1 ] {} <Information> MemoryWorker: Starting background memory thread with period of 50ms, using Cgroups as source, purging dirty pages enabled (total memory threshold ratio: 0.9, dirty pages threshold ratio: 0.2, page size: 4096)
+2026.12.28 10:04:05.852737 [ 31 ] {} <Information> MemoryWorker: Default dirty pages decay period: 5000ms
+2026.12.28 10:04:05.853607 [ 1 ] {} <Information> AsynchronousMetrics: Will use cgroup reader from '/sys/fs/cgroup/' (cgroups version: v2)
+2026.12.28 10:04:05.857252 [ 1 ] {} <Information> Context: Cannot connect to ZooKeeper (or Keeper) before internal Keeper start, will wait for Keeper synchronously
+2026.12.28 10:04:05.859425 [ 1 ] {} <Information> KeeperContext: Keeper feature flag FILTERED_LIST: enabled
+2026.12.28 10:04:05.859457 [ 1 ] {} <Information> KeeperContext: Keeper feature flag MULTI_READ: enabled
+2026.12.28 10:04:05.859476 [ 1 ] {} <Information> KeeperContext: Keeper feature flag CHECK_NOT_EXISTS: enabled
+2026.12.28 10:04:05.860335 [ 1 ] {} <Information> KeeperContext: Keeper feature flag CREATE_IF_NOT_EXISTS: enabled
+2026.12.28 10:04:05.860362 [ 1 ] {} <Information> KeeperContext: Keeper feature flag REMOVE_RECURSIVE: enabled
+2026.12.28 10:04:05.860380 [ 1 ] {} <Information> KeeperContext: Keeper feature flag MULTI_WATCHES: enabled
+2026.12.28 10:04:05.860401 [ 1 ] {} <Information> KeeperContext: Keeper feature flag CHECK_STAT: enabled
+2026.12.28 10:04:05.860420 [ 1 ] {} <Information> KeeperContext: Keeper feature flag PERSISTENT_WATCHES: enabled
+2026.12.28 10:04:05.860438 [ 1 ] {} <Information> KeeperContext: Keeper feature flag CREATE_WITH_STATS: disabled
+2026.12.28 10:04:05.860456 [ 1 ] {} <Information> KeeperContext: Keeper feature flag TRY_REMOVE: enabled
+2026.12.28 10:04:05.860475 [ 1 ] {} <Information> KeeperContext: Keeper feature flag LIST_WITH_STAT_AND_DATA: enabled
+2026.12.28 10:04:05.868757 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.28 10:04:05.869209 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::KeeperStateManager(int, String const&, String const&, Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::KeeperContext>) @ 0x0000000015ae8d53
+7. DB::KeeperServer::KeeperServer(std::shared_ptr<DB::KeeperConfigurationAndSettings> const&, Poco::Util::AbstractConfiguration const&, ConcurrentBoundedQueue<DB::KeeperResponseForSession>&, ConcurrentBoundedQueue<DB::CreateSnapshotTask>&, std::shared_ptr<DB::KeeperContext>, DB::KeeperSnapshotManagerS3&, std::function<void (unsigned long, DB::KeeperRequestForSession const&)>) @ 0x0000000015a448fd
+8. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a11d82
+9. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+10. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+11. Poco::Util::Application::run() @ 0x00000000188a7ff1
+12. DB::Keeper::run() @ 0x000000000a3488ba
+13. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+14. main @ 0x000000000a345f1d
+15. __pow_finite @ 0x0000000000029d90
+16. __remainder_finite @ 0x0000000000029e40
+17. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.28 10:04:05.869545 [ 1 ] {} <Warning> KeeperLogStore: No logs exists in /var/lib/clickhouse/coordination/log. It's Ok if it's the first run of clickhouse-keeper.
+2026.12.28 10:04:05.870021 [ 1 ] {} <Information> KeeperLogStore: force_sync enabled
+2026.12.28 10:04:05.870084 [ 1 ] {} <Warning> KeeperLogStore: Removing all changelogs
+2026.12.28 10:04:05.870274 [ 1 ] {} <Information> KeeperServer: No config in log store and snapshot, probably it's initial run. Will use config from .xml on disk
+2026.12.28 10:04:05.916965 [ 30 ] {} <Information> MemoryTracker: Correcting the value of global memory tracker from 25.89 MiB to 37.85 MiB
+2026.12.28 10:04:05.917114 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.28 10:04:05.919088 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperServer::startup(Poco::Util::AbstractConfiguration const&, bool) @ 0x0000000015a4d917
+7. DB::KeeperDispatcher::initialize(Poco::Util::AbstractConfiguration const&, bool, bool, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a12202
+8. DB::Context::initializeKeeperDispatcher(bool) const @ 0x0000000013cfc20f
+9. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34b9f9
+10. Poco::Util::Application::run() @ 0x00000000188a7ff1
+11. DB::Keeper::run() @ 0x000000000a3488ba
+12. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+13. main @ 0x000000000a345f1d
+14. __pow_finite @ 0x0000000000029d90
+15. __remainder_finite @ 0x0000000000029e40
+16. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.28 10:04:05.931800 [ 44 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_0, current threads: 0
+2026.12.28 10:04:05.933258 [ 43 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_1, current threads: 0
+2026.12.28 10:04:05.937102 [ 45 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_2, current threads: 1
+2026.12.28 10:04:05.937355 [ 46 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_3, current threads: 1
+2026.12.28 10:04:05.939325 [ 48 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_4, current threads: 4
+2026.12.28 10:04:05.941308 [ 49 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_5, current threads: 4
+2026.12.28 10:04:05.941503 [ 50 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_6, current threads: 4
+2026.12.28 10:04:05.942403 [ 51 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_7, current threads: 4
+2026.12.28 10:04:05.948765 [ 47 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_15, current threads: 8
+2026.12.28 10:04:05.942439 [ 1 ] {} <Information> RaftInstance: Raft ASIO listener initiated on :::9234, unsecured
+2026.12.28 10:04:05.942664 [ 52 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_8, current threads: 4
+2026.12.28 10:04:05.943031 [ 53 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_9, current threads: 4
+2026.12.28 10:04:05.943108 [ 54 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_10, current threads: 4
+2026.12.28 10:04:05.943378 [ 55 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_11, current threads: 4
+2026.12.28 10:04:05.945835 [ 56 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_12, current threads: 4
+2026.12.28 10:04:05.945941 [ 57 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_13, current threads: 4
+2026.12.28 10:04:05.947302 [ 58 ] {} <Information> RaftInstance: spawned asio worker thread nuraft_w_14, current threads: 4
+2026.12.28 10:04:05.951445 [ 1 ] {} <Information> RaftInstance: parameters: election timeout range 1000 - 2000, heartbeat 500, leadership expiry 10000, max batch 100, backoff 50, snapshot distance 100000, enable randomized snapshot creation NO, log sync stop gap 99999, use new joiner type NO, reserved logs 100000, client timeout 10000, auto forwarding on, API call type async, custom commit quorum size 0, custom election quorum size 0, snapshot receiver included, leadership transfer wait time 0, grace period of lagging state machine 0, snapshot IO: blocking, parallel log appending: on, streaming mode max log gap 0, max bytes 0
+2026.12.28 10:04:05.951477 [ 1 ] {} <Information> RaftInstance: new election timeout range: 1000 - 2000
+2026.12.28 10:04:05.951511 [ 1 ] {} <Information> RaftInstance:    === INIT RAFT SERVER ===
+commit index 0
+term 0
+election timer allowed
+catching-up no
+log store start 1, end 0
+config log idx 0, prev log idx 0
+ -- ASYNC REPLICATION --
+2026.12.28 10:04:05.951533 [ 1 ] {} <Information> RaftInstance: peer 1: DC ID 0, clickhouse-keeper-01:9234, voting member, 1
+my id: 1, voting_member
+num peers: 0
+2026.12.28 10:04:05.951559 [ 1 ] {} <Information> RaftInstance: global manager does not exist. will use local thread for commit and append
+2026.12.28 10:04:05.951689 [ 1 ] {} <Information> RaftInstance: wait for HB, for 50 + [1000, 2000] ms
+2026.12.28 10:04:05.951825 [ 60 ] {} <Information> RaftInstance: bg append_entries thread initiated
+2026.12.28 10:04:07.188571 [ 43 ] {} <Warning> RaftInstance: Election timeout, initiate leader election
+2026.12.28 10:04:07.188683 [ 43 ] {} <Information> RaftInstance: [PRIORITY] decay, target 1 -> 1, mine 1
+2026.12.28 10:04:07.188816 [ 43 ] {} <Information> RaftInstance: [ELECTION TIMEOUT] current role: follower, log last term 0, state term 0, target p 1, my p 1, hb dead, pre-vote NOT done
+2026.12.28 10:04:07.192250 [ 43 ] {} <Information> RaftInstance: [VOTE INIT] my id 1, my role candidate, term 1, log idx 0, log term 0, priority (target 1 / mine 1)
+2026.12.28 10:04:07.192298 [ 43 ] {} <Information> RaftInstance: number of pending commit elements: 0
+2026.12.28 10:04:07.192329 [ 43 ] {} <Information> RaftInstance: state machine commit index 0, precommit index 0, last log index 0
+2026.12.28 10:04:07.195823 [ 43 ] {} <Information> RaftInstance: [BECOME LEADER] appended new config at 1
+2026.12.28 10:04:07.195914 [ 59 ] {} <Information> RaftInstance: config at index 1 is committed, prev config log idx 0
+2026.12.28 10:04:07.195941 [ 59 ] {} <Information> RaftInstance: new config log idx 1, prev log idx 0, cur config log idx 0, prev log idx 0
+2026.12.28 10:04:07.195962 [ 59 ] {} <Information> RaftInstance: new configuration: log idx 1, prev log idx 0
+peer 1, DC ID 0, clickhouse-keeper-01:9234, voting member, regular member, 1
+my id: 1, leader: 1, term: 1
+2026.12.28 10:04:07.196616 [ 1 ] {} <Information> Application: Listening for Keeper (tcp): 0.0.0.0:9181
+2026.12.28 10:04:07.221247 [ 1 ] {} <Information> Application: keeper_server.max_memory_usage_soft_limit is set to 7.13 GiB
+2026.12.28 10:04:07.226732 [ 1 ] {} <Warning> DNSResolver: Cannot resolve host (clickhouse-keeper-01), error 0: DNS error.
+2026.12.28 10:04:07.227119 [ 1 ] {} <Error> bool DB::(anonymous namespace)::isLocalhost(const std::string &): Code: 198. DB::NetException: Not found address of host: clickhouse-keeper-01. (DNS_ERROR), Stack trace (when copying this message, always include the lines below):
+
+0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x00000000120fb0ea
+1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000000a354e4e
+2. DB::NetException::NetException<String const&>(int, FormatStringHelperImpl<std::type_identity<String const&>::type>, String const&) @ 0x00000000120cd201
+3. DB::(anonymous namespace)::hostByName(String const&) @ 0x00000000120d03c8
+4. DB::DNSResolver::getResolvedIPAddressesWithFiltering(String const&) @ 0x00000000120ccb14
+5. DB::KeeperStateManager::parseServersConfiguration(Poco::Util::AbstractConfiguration const&, bool, bool) const @ 0x0000000015ae4c1b
+6. DB::KeeperStateManager::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&, DB::CoordinationSettings const&) const @ 0x0000000015aed8cb
+7. DB::KeeperServer::getRaftConfigurationDiff(Poco::Util::AbstractConfiguration const&) @ 0x0000000015a541bc
+8. DB::KeeperDispatcher::updateConfiguration(Poco::Util::AbstractConfiguration const&, std::shared_ptr<DB::Macros const> const&) @ 0x0000000015a1ea41
+9. DB::Context::updateKeeperConfiguration(Poco::Util::AbstractConfiguration const&) const @ 0x0000000013cfd5cc
+10. void std::__function::__policy_func<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>::__call_func[abi:fe210105]<DB::Keeper::main(std::vector<String, std::allocator<String>> const&)::$_8>(std::__function::__policy_storage const*, Poco::AutoPtr<Poco::Util::AbstractConfiguration>&&, bool) @ 0x000000000a3598d9
+11. DB::ConfigReloader::reloadIfNewer(bool, bool, bool, bool) @ 0x00000000120865db
+12. DB::ConfigReloader::ConfigReloader(std::basic_string_view<char, std::char_traits<char>>, std::vector<String, std::allocator<String>> const&, String const&, std::unique_ptr<zkutil::ZooKeeperNodeCache, std::default_delete<zkutil::ZooKeeperNodeCache>>&&, std::shared_ptr<Poco::Event> const&, std::function<void (Poco::AutoPtr<Poco::Util::AbstractConfiguration>, bool)>&&) @ 0x0000000012084c6d
+13. DB::Keeper::main(std::vector<String, std::allocator<String>> const&) @ 0x000000000a34ce28
+14. Poco::Util::Application::run() @ 0x00000000188a7ff1
+15. DB::Keeper::run() @ 0x000000000a3488ba
+16. mainEntryClickHouseKeeper(int, char**) @ 0x000000000a3473cb
+17. main @ 0x000000000a345f1d
+18. __pow_finite @ 0x0000000000029d90
+19. __remainder_finite @ 0x0000000000029e40
+20. _start @ 0x0000000006d5de6e
+ (version 26.3.32.14 (official build))
+2026.12.28 10:04:07.227219 [ 1 ] {} <Information> CertificateReloader: One of paths is empty. Cannot apply new configuration for certificates. Fill all paths and try again.
+2026.12.28 10:04:07.228588 [ 1 ] {} <Information> CertificateReloader: One of paths is empty. Cannot apply new configuration for certificates. Fill all paths and try again.
+2026.12.28 10:04:07.228898 [ 1 ] {} <Information> CgroupsMemoryUsageObserver: Started cgroup current memory usage observer thread
+2026.12.28 10:04:07.229065 [ 67 ] {} <Information> CgroupsMemoryUsageObserver: Memory amount initially available to the process is 7.92 GiB
+2026.12.28 10:04:07.229108 [ 1 ] {} <Information> Application: Ready for connections.
+2026.12.28 10:04:08.355392 [ 32 ] {} <Information> KeeperTCPHandler: Requesting session ID for the new client
+2026.12.28 10:04:08.359338 [ 32 ] {} <Information> KeeperTCPHandler: Received session ID 1
+2026.12.28 10:04:10.929080 [ 31 ] {} <Information> MemoryWorker: Setting jemalloc's dirty pages decay period to 0ms (disabling automatic decay) because of high memory usage for a longer period of time (> 5000ms). This should provide server with more memory but it could negatively impact the performance
+2026.12.28 10:14:43.754354 [ 29 ] {} <Information> Application: Received termination signal (Terminated)
+2026.12.28 10:14:43.754407 [ 1 ] {} <Information> CgroupsMemoryUsageObserver: Stopped cgroup current memory usage observer thread
+2026.12.28 10:14:43.754412 [ 1 ] {} <Information> Application: Shutting down.
+2026.12.28 10:14:43.755737 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.755835 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.755859 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.755880 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.755946 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.755970 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.755996 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.756075 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.756100 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.756166 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.756191 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.756252 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.756275 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.756337 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.756363 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.756566 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.756649 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.756674 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.756699 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.756779 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.756809 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.756898 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.756922 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.756986 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.757010 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.757038 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.757113 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.757137 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.757159 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.757228 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.757253 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.757323 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.757349 [ 63 ] {} <Information> Poco: Shutting down TCPServer: Invalid argument: Invalid argument
+2026.12.28 10:14:43.757806 [ 1 ] {} <Information> Application: Closed all listening sockets.
+2026.12.28 10:14:43.757809 [ 1 ] {} <Information> Application: Closed connections to Keeper.
+2026.12.28 10:14:44.220988 [ 1 ] {} <Information> RaftInstance: shutting down raft core
+2026.12.28 10:14:44.221060 [ 1 ] {} <Information> RaftInstance: sent stop signal to the commit thread.
+2026.12.28 10:14:44.221066 [ 1 ] {} <Information> RaftInstance: cancelled all schedulers.
+2026.12.28 10:14:44.221580 [ 1 ] {} <Information> RaftInstance: commit thread stopped.
+2026.12.28 10:14:44.221619 [ 1 ] {} <Information> RaftInstance: all pending commit elements dropped.
+2026.12.28 10:14:44.221623 [ 1 ] {} <Information> RaftInstance: reset all pointers.
+2026.12.28 10:14:44.221628 [ 1 ] {} <Information> RaftInstance: joined terminated commit thread.
+2026.12.28 10:14:44.221667 [ 60 ] {} <Information> RaftInstance: bg append_entries thread terminated
+2026.12.28 10:14:44.221686 [ 1 ] {} <Information> RaftInstance: sent stop signal to background append thread.
+2026.12.28 10:14:44.221711 [ 1 ] {} <Information> RaftInstance: clean up auto-forwarding queue: 0 elems
+2026.12.28 10:14:44.221759 [ 1 ] {} <Information> RaftInstance: clean up auto-forwarding clients
+2026.12.28 10:14:44.221791 [ 1 ] {} <Information> RaftInstance: raft_server shutdown completed.
+2026.12.28 10:14:44.221795 [ 1 ] {} <Information> RaftInstance: manually create a snapshot on 70
+2026.12.28 10:14:44.221802 [ 1 ] {} <Information> RaftInstance: creating a snapshot for index 70
+2026.12.28 10:14:44.221808 [ 1 ] {} <Information> RaftInstance: create snapshot idx 70 log_term 1
+2026.12.28 10:14:44.221853 [ 1 ] {} <Information> KeeperStateMachine: Creating a snapshot during shutdown because 'create_snapshot_on_exit' is enabled.
+2026.12.28 10:14:44.227003 [ 1 ] {} <Information> RaftInstance: snapshot idx 70 log_term 1 created, compact the log store if needed
+2026.12.28 10:14:44.227017 [ 1 ] {} <Information> RaftInstance: create snapshot idx 70 log_term 1 done: 5205 us elapsed
+2026.12.28 10:14:44.227618 [ 58 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_14, remaining threads: 15
+2026.12.28 10:14:44.227713 [ 49 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_5, remaining threads: 14
+2026.12.28 10:14:44.227813 [ 57 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_13, remaining threads: 13
+2026.12.28 10:14:44.227885 [ 55 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_11, remaining threads: 12
+2026.12.28 10:14:44.227992 [ 52 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_8, remaining threads: 11
+2026.12.28 10:14:44.228081 [ 54 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_10, remaining threads: 10
+2026.12.28 10:14:44.228187 [ 51 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_7, remaining threads: 9
+2026.12.28 10:14:44.228236 [ 48 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_4, remaining threads: 7
+2026.12.28 10:14:44.228261 [ 50 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_6, remaining threads: 8
+2026.12.28 10:14:44.228276 [ 53 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_9, remaining threads: 6
+2026.12.28 10:14:44.228278 [ 44 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_0, remaining threads: 5
+2026.12.28 10:14:44.228288 [ 47 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_15, remaining threads: 4
+2026.12.28 10:14:44.228302 [ 56 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_12, remaining threads: 3
+2026.12.28 10:14:44.228315 [ 46 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_3, remaining threads: 1
+2026.12.28 10:14:44.228324 [ 45 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_2, remaining threads: 2
+2026.12.28 10:14:44.228541 [ 43 ] {} <Information> RaftInstance: end of asio worker thread nuraft_w_1, remaining threads: 0
+2026.12.28 10:14:44.230192 [ 1 ] {} <Information> KeeperSnapshotManagerS3: KeeperSnapshotManagerS3 shut down
+2026.12.28 10:14:44.230784 [ 1 ] {} <Information> KeeperLogStore: Changelog is shut down
+2026.12.28 10:14:44.232092 [ 1 ] {} <Information> Application: Waiting for background threads
+2026.12.28 10:14:44.243656 [ 1 ] {} <Information> Application: Background threads finished in 11 ms
+2026.12.28 10:14:44.243729 [ 1 ] {} <Information> Application: shutting down
+2026.12.28 10:14:44.243847 [ 29 ] {} <Information> BaseDaemon: Stop SignalListener thread

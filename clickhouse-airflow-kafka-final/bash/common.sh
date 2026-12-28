@@ -7,7 +7,8 @@ COMPOSE_FILE="$PROJECT_DIR/docker-compose-clickhouse-airflow-kafka-final.yaml"
 
 KAFKA_TOPIC="russia_real_estate_stream"
 
-# Выполнять команды Compose из корня проекта.
+
+
 dc() {
     docker compose -f "$COMPOSE_FILE" "$@"
 }
@@ -36,5 +37,3 @@ require_project_files() {
         exit 1
     fi
 }
-
-echo "Project directory: $PROJECT_DIR"

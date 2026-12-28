@@ -29,13 +29,6 @@ for file in "${REQUIRED_FILES[@]}"; do
     fi
 done
 
-echo
-if [[ -f "$PROJECT_DIR/data.csv" ]]; then
-    echo "[OK] data.csv found"
-else
-    echo "[WARNING] data.csv not found."
-    echo "Place the dataset in the project root before running load.sh."
-fi
 
 echo
 echo "Checking Compose configuration..."

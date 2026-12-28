@@ -16,10 +16,8 @@ COMPOSE_FILE = BASE_DIR / "docker-compose-clickhouse-airflow-kafka-final.yaml"
 
 TOPIC = "russia_real_estate_stream"
 
-# Значения по умолчанию сохраняют прежнее поведение.
 DEFAULT_INTERVAL = 0.2
 
-# Kafka Console Producer запускается внутри контейнера Kafka.
 KAFKA_COMMAND = [
     "docker",
     "compose",
@@ -76,7 +74,6 @@ def parse_arguments():
 
 
 def send_message(proc, payload):
-    """Отправляет одну строку JSON в Kafka Console Producer."""
 
     if proc.stdin is None:
         raise RuntimeError("Kafka producer stdin is unavailable.")
@@ -86,7 +83,6 @@ def send_message(proc, payload):
 
 
 def create_payload(row):
-    """Преобразует строку CSV в JSON."""
 
     return json.dumps(
         row,
@@ -144,7 +140,6 @@ def main():
 
             for row in reader:
 
-                # Ограничиваем число исходных строк CSV.
                 if (
                     args.count is not None
                     and source_rows >= args.count
@@ -154,26 +149,12 @@ def main():
                 source_rows += 1
 
                 if source_rows % 10 == 0:
-                    row["price"] = "-1"
-                    business_errors += 1
+                  row["price"] = "-1"
+                  business_errors += 1
+                payload = create_payload(row)
+                send_message(proc, payload)
+                sent_messages += 1
 
-                    payload = create_payload(row)
-                    send_message(proc, payload)
-                    sent_messages += 1
-
-                    print(
-                        f"[{source_rows}] "
-                        f"BUSINESS ERROR: negative price"
-                    )
-
-                else:
-                    payload = create_payload(row)
-                    send_message(proc, payload)
-                    sent_messages += 1
-
-                    print(
-                        f"[{source_rows}] VALID MESSAGE"
-                    )
 
 
                 if source_rows % 25 == 0:
@@ -185,10 +166,12 @@ def main():
 
                     sent_messages += 1
                     broken_messages += 1
-
+                if source_rows % 100 == 0:
                     print(
-                        f"[{source_rows}] BROKEN JSON SENT"
-                    )
+                        f"Progress: {source_rows} source rows processed, "
+                        f"{sent_messages} messages sent."
+                        )
+
 
 
                 if args.interval > 0:
