@@ -1,4 +1,3 @@
-/clickhouse-airflow-kafka-final/airflow/.env
 /clickhouse-airflow-kafka-final/airflow/logs/
 /clickhouse-airflow-kafka-final/airflow/volumes/postgres/
 /clickhouse-airflow-kafka-final/clickhouse/fs/volumes/clickhouse-node-01/db/
